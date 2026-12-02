@@ -448,6 +448,19 @@ img {
   font-weight: 700;
 }
 
+.hero-edition {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+  margin: 16px 0 0;
+  color: #7b1838;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  line-height: 1.4;
+}
+
 .hero h1 {
   margin: 14px 0 25px;
 

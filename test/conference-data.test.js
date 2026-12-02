@@ -368,6 +368,19 @@ test('registration pages show a closed notice and no longer accept submissions',
   assert.match(pages[1], /href="sponsors\.html"[^>]*>استكشفوا شركاءنا<\/a>/);
 });
 
+test('homepage hero identifies the third edition', async () => {
+  const pages = await Promise.all([
+    readFile(new URL('../index.html', import.meta.url), 'utf8'),
+    readFile(new URL('../ar/index.html', import.meta.url), 'utf8')
+  ]);
+
+  for (const html of pages) {
+    assert.match(html, /<p class="hero-edition" aria-label="The 3rd Edition \| النسخة الثالثة">/);
+    assert.match(html, /The 3rd Edition/);
+    assert.match(html, /النسخة الثالثة/);
+  }
+});
+
 test('organizer homepage links open the company website safely', async () => {
   const pages = await Promise.all([
     readFile(new URL('../index.html', import.meta.url), 'utf8'),

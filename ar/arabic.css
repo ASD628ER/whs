@@ -74,6 +74,12 @@ html[lang="ar"] .hero-lead-contrast {
   color: var(--deep);
 }
 
+html[lang="ar"] .hero-edition {
+  justify-content: flex-start;
+  margin-inline: 0;
+  letter-spacing: 0;
+}
+
 html[dir="rtl"] .hero-actions {
   justify-content: flex-start;
 }
