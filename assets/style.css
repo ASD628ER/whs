@@ -847,11 +847,10 @@ h1 em {
   line-height: 1.85;
 }
 
-.registration-closed-fees {
+.registration-closed-partners {
   min-height: 48px;
   border-color: var(--gold);
 }
-
 
 /* =========================================================
    EVENT DETAILS
