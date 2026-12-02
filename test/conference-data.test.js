@@ -375,10 +375,9 @@ test('organizer homepage links open the company website safely', async () => {
   ]);
 
   for (const html of pages) {
-    assert.match(
-      html,
-      /<a class="organizer-name btn btn-light" href="https:\/\/science\.elmawy\.com\/" target="_blank" rel="noopener noreferrer">SCIENCE EVENT MANAGEMENT<\/a>/
-    );
+    assert.match(html, /<section class="organizer-section" aria-labelledby="organizer-title">/);
+    assert.match(html, /<h2 id="organizer-title">Science Event Management<\/h2>/);
+    assert.match(html, /<a class="organizer-link" href="https:\/\/science\.elmawy\.com\/" target="_blank" rel="noopener noreferrer">/);
   }
 });
 

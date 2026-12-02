@@ -7,6 +7,21 @@
 const cinematicIntro =
   document.getElementById('cinematicIntro');
 
+const organizerSection =
+  document.querySelector('.organizer-section');
+
+if (organizerSection && 'IntersectionObserver' in window) {
+  organizerSection.classList.add('organizer-motion-ready');
+
+  const organizerObserver = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      organizerSection.classList.add('is-visible');
+      organizerObserver.disconnect();
+    }
+  }, { threshold: 0.18 });
+
+  organizerObserver.observe(organizerSection);
+}
 
 if (cinematicIntro) {
 
