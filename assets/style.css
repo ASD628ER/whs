@@ -801,6 +801,57 @@ h1 em {
   font-size: 16px;
 }
 
+.registration-closed-page {
+  display: grid;
+  min-height: min(680px, max(540px, calc(100vh - 82px)));
+  place-items: center;
+  padding: 125px 0 80px;
+}
+
+.registration-closed-content {
+  max-width: 900px;
+  text-align: center;
+}
+
+.registration-closed-content .eyebrow {
+  margin-bottom: 24px;
+}
+
+.registration-closed-mark {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  margin: 0 auto 24px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.registration-closed-content h1 {
+  max-width: 860px;
+  margin: 0 auto 22px;
+  font-size: clamp(36px, 5.4vw, 64px);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  text-transform: none;
+  transform: none;
+  text-shadow: none;
+}
+
+.registration-closed-content .registration-closed-message {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.85;
+}
+
+.registration-closed-fees {
+  min-height: 48px;
+  border-color: var(--gold);
+}
+
 
 /* =========================================================
    EVENT DETAILS
@@ -1705,16 +1756,6 @@ h1 em {
   grid-template-columns: 1fr 1fr;
 
   gap: 18px;
-}
-
-.registration-closed {
-  display: grid;
-  min-height: 120px;
-  place-items: center;
-  color: var(--plum);
-  font-size: clamp(20px, 2.5vw, 28px);
-  font-weight: 700;
-  text-align: center;
 }
 
 .field {

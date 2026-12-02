@@ -347,7 +347,13 @@ test('registration pages show a closed notice and no longer accept submissions',
     readFile(new URL('../ar/registration.html', import.meta.url), 'utf8')
   ]);
 
-  assert.match(pages[0], /<div class="registration-closed" role="status">\s*Thank you for your interest\. Registration is now closed\./i);
+  assert.match(pages[0], /<h1>Registration is Now Closed<\/h1>/);
+  assert.match(
+    pages[0],
+    /Thank you for your interest in the Women’s Health Summit\. Registration for this edition has officially closed\./
+  );
+  assert.equal((pages[0].match(/Thank you for your interest/g) ?? []).length, 1);
+  assert.match(pages[0], /href="fees\.html"[^>]*>View Participation Fees<\/a>/);
   assert.match(pages[1], /<div class="registration-closed" role="status">شكرًا لاهتمامكم\. تم قفل التسجيل\.<\/div>/);
   for (const html of pages) {
     assert.doesNotMatch(html, /<form\b|data-registration-form/i);
