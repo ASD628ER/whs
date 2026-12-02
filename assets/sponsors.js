@@ -101,7 +101,7 @@ async function loadSponsors() {
   } catch (error) {
     console.error('WHS sponsor data error:', error);
     sponsorsRoot.textContent = sponsorsLocale === 'ar'
-      ? 'تعذر تحميل معلومات الرعاة. يُرجى المحاولة مرة أخرى لاحقًا.'
+      ? 'تعذّر تحميل معلومات الشركاء الاستراتيجيين والرعاة. يُرجى إعادة المحاولة لاحقًا.'
       : 'Sponsor information could not be loaded. Please try again later.';
     sponsorsRoot.classList.add('sponsor-load-error');
   }

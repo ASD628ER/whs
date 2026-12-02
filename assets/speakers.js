@@ -17,16 +17,16 @@ const labels = {
     }
   },
   ar: {
-    loading: 'جارٍ تحميل المتحدثين…',
-    loadError: 'تعذر تحميل بيانات المتحدثين.',
-    noResults: 'لا توجد نتائج مطابقة.',
-    people: 'متحدثًا ورئيس جلسة',
+    loading: 'جارٍ تحميل الهيئة العلمية والمتحدثين…',
+    loadError: 'تعذر تحميل بيانات الهيئة العلمية والمتحدثين.',
+    noResults: 'لا توجد نتائج مطابقة لمعايير البحث.',
+    people: 'من المتحدثين والخبراء',
     roles: {
       speakers: 'متحدث',
-      moderators: 'منسق',
+      moderators: 'مدير الجلسة',
       chairpersons: 'رئيس الجلسة',
-      panelists: 'عضو جلسة',
-      facilitators: 'ميسر'
+      panelists: 'عضو جلسة نقاشية',
+      facilitators: 'ميسّر جلسة'
     }
   }
 };

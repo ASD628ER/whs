@@ -31,23 +31,23 @@ const agendaLabels = {
     loadError: 'تعذر تحميل برنامج المؤتمر. يُرجى المحاولة مرة أخرى لاحقًا.',
     type: {
       registration: 'التسجيل',
-      opening: 'افتتاح',
-      panel: 'نقاش جماعي',
+      opening: 'الجلسة الافتتاحية',
+      panel: 'جلسة نقاشية',
       break: 'استراحة',
-      symposium: 'ندوة',
-      session: 'جلسة',
+      symposium: 'ندوة علمية',
+      session: 'جلسة علمية',
       workshop: 'ورشة عمل',
-      masterclass: 'درس متقدم',
-      debate: 'مناظرة'
+      masterclass: 'جلسة علمية متقدمة',
+      debate: 'مناظرة علمية'
     },
-    trackNavigation: 'انتقلي إلى مسار',
-    details: 'عرض تفاصيل الجلسة',
-    speakers: 'المتحدثون',
-    moderators: 'المنسقون',
-    panelists: 'أعضاء الجلسة',
-    chairpersons: 'رؤساء الجلسة',
-    facilitators: 'الميسرون',
-    morePeople: 'أسماء أخرى',
+    trackNavigation: 'التنقل بين المحاور العلمية',
+    details: 'عرض تفاصيل الجلسة العلمية',
+    speakers: 'المتحدثون والخبراء',
+    moderators: 'مديرو الجلسات',
+    panelists: 'أعضاء الجلسات النقاشية',
+    chairpersons: 'رؤساء الجلسات',
+    facilitators: 'ميسّرو الجلسات',
+    morePeople: 'مشاركون آخرون',
     conferencePresident: 'رئيس المؤتمر'
   }
 };
