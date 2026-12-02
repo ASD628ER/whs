@@ -382,6 +382,18 @@ test('fee pages show a closed notice in both languages', async () => {
   assert.doesNotMatch(arabicPage, /قريبًا|تفاصيل الرسوم ستُعلن لاحقًا/);
 });
 
+test('program pages omit the program update notice in both languages', async () => {
+  const pages = await Promise.all([
+    readFile(new URL('../program.html', import.meta.url), 'utf8'),
+    readFile(new URL('../program-ar.html', import.meta.url), 'utf8'),
+    readFile(new URL('../ar/program.html', import.meta.url), 'utf8')
+  ]);
+
+  for (const html of pages) {
+    assert.doesNotMatch(html, /program-update|PROGRAM UPDATE|تحديث البرنامج|Detailed session titles|سيتم الإعلان عن عناوين الجلسات/i);
+  }
+});
+
 test('homepage hero identifies the third edition', async () => {
   const pages = await Promise.all([
     readFile(new URL('../index.html', import.meta.url), 'utf8'),
