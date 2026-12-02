@@ -341,7 +341,7 @@ function initProgramHover() {
             .querySelector('h3')
             ?.textContent
             .trim() ||
-          'WHS Egypt 2026';
+          'WHS 2026';
 
 
         preview.classList.add(
