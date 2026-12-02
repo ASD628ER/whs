@@ -358,14 +358,14 @@ test('registration pages show a closed notice and no longer accept submissions',
   assert.match(pages[1], /<h1>تم قفل التسجيل<\/h1>/);
   assert.match(
     pages[1],
-    /شكرًا لاهتمامكم بالمؤتمر الطبي لصحة المرأة\. نود إعلامكم بأن التسجيل لهذه النسخة قد أُغلق رسميًا\./
+    /مع التقدير للاهتمام بالمؤتمر الطبي لصحة المرأة، أُغلق التسجيل لهذه النسخة رسميًا\./
   );
-  assert.equal((pages[1].match(/شكرًا لاهتمامكم بالمؤتمر الطبي لصحة المرأة/g) ?? []).length, 1);
+  assert.equal((pages[1].match(/مع التقدير للاهتمام بالمؤتمر الطبي لصحة المرأة/g) ?? []).length, 1);
   for (const html of pages) {
     assert.doesNotMatch(html, /<form\b|data-registration-form/i);
     assert.doesNotMatch(html, /fees\.html|View Participation Fees|الاطلاع على رسوم الاشتراك/i);
   }
-  assert.match(pages[1], /href="sponsors\.html"[^>]*>استكشفوا شركاءنا<\/a>/);
+  assert.match(pages[1], /href="sponsors\.html"[^>]*>الشركاء والجهات الداعمة<\/a>/);
 });
 
 test('fee pages show a closed notice in both languages', async () => {
