@@ -69,6 +69,11 @@ html[dir="rtl"] .page-hero .registration-closed-content {
   text-align: center;
 }
 
+html[lang="ar"] .hero-kicker,
+html[lang="ar"] .hero-lead-contrast {
+  color: var(--deep);
+}
+
 html[dir="rtl"] .hero-actions {
   justify-content: flex-start;
 }

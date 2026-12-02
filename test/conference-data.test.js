@@ -325,6 +325,7 @@ test('shared styles prevent horizontal overflow and preserve visible keyboard fo
   ]);
 
   assert.match(siteCss, /html\s*,\s*body\s*\{\s*overflow-x:\s*clip\s*;/i);
+  assert.match(siteCss, /--muted:\s*var\(--deep\)/i);
   assert.doesNotMatch(siteCss, /\bwidth:\s*100vw\b/i);
   assert.match(siteCss, /width:\s*min\(\s*320px\s*,\s*calc\(100vw\s*-\s*48px\)\s*\)/i);
   assert.match(siteCss, /:focus-visible/i);
@@ -363,6 +364,20 @@ test('registration pages show a closed notice and no longer accept submissions',
   assert.match(pages[1], /href="fees\.html"[^>]*>الاطلاع على رسوم الاشتراك<\/a>/);
   for (const html of pages) {
     assert.doesNotMatch(html, /<form\b|data-registration-form/i);
+  }
+});
+
+test('organizer homepage links open the company website safely', async () => {
+  const pages = await Promise.all([
+    readFile(new URL('../index.html', import.meta.url), 'utf8'),
+    readFile(new URL('../ar/index.html', import.meta.url), 'utf8')
+  ]);
+
+  for (const html of pages) {
+    assert.match(
+      html,
+      /<a class="organizer-name btn btn-light" href="https:\/\/science\.elmawy\.com\/" target="_blank" rel="noopener noreferrer">SCIENCE EVENT MANAGEMENT<\/a>/
+    );
   }
 });
 

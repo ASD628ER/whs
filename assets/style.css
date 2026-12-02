@@ -12,7 +12,7 @@
   --soft: #fde8f0;
   --ivory: #fffaf7;
   --ink: #2b2027;
-  --muted: #7d7078;
+  --muted: var(--deep);
   --line: #eadde3;
   --gold: #b99a61;
 }
@@ -345,7 +345,7 @@ img {
   text-transform: uppercase;
   letter-spacing: .09em;
 
-  color: #6e6168;
+  color: var(--muted);
 }
 
 .nav a.active,
@@ -1278,7 +1278,7 @@ h1 em {
 
   cursor: pointer;
 
-  color: #9a8790;
+  color: var(--muted);
 }
 
 .agenda-tab:last-child {
@@ -1546,7 +1546,7 @@ h1 em {
 
 .program-row small {
   font-size: 11px;
-  color: #9a8790;
+  color: var(--muted);
 }
 
 .program-row time {
@@ -1582,7 +1582,7 @@ h1 em {
   border-radius: 18px;
   background: #fff;
   text-align: center;
-  color: #a38d97;
+  color: var(--muted);
   font-size: 10px;
   letter-spacing: .12em;
   box-shadow: 0 10px 28px rgba(53, 23, 37, .045);

@@ -13,7 +13,7 @@
   --ivory: #FFFAF7;
   --white: #FFFFFF;
   --ink: #2B2027;
-  --muted: #7D7078;
+  --muted: var(--deep);
   --line: #EADDE3;
   --soft-pink: #FDE8F0;
 

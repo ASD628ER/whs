@@ -166,7 +166,7 @@
 .sponsor-card-name {
   position: relative;
   z-index: 1;
-  color: #66545e;
+  color: var(--muted);
   font-size: .85rem;
   font-weight: 500;
   line-height: 1.4;
