@@ -1818,6 +1818,7 @@ h1 em {
   gap: 20px;
   padding: 0 23px;
   border: 1px solid var(--organizer-burgundy);
+  border-radius: 999px;
   background: var(--organizer-burgundy);
   color: #fff;
   font-size: 10px;
