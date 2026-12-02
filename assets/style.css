@@ -30,6 +30,11 @@ body {
   overflow-x: clip;
 }
 
+html[dir="rtl"],
+html[dir="rtl"] * {
+  letter-spacing: 0 !important;
+}
+
 body {
   margin: 0;
   background-color: var(--ivory);

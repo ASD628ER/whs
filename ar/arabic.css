@@ -1,5 +1,16 @@
+[lang="ar"],
+[lang="ar"] *,
+[dir="rtl"],
+[dir="rtl"] *,
+html[lang="ar"] * {
+  font-family: 'Cairo', 'Tajawal', -apple-system, BlinkMacSystemFont, 'Geeza Pro', 'SF Arabic', sans-serif !important;
+  font-feature-settings: "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  letter-spacing: 0 !important;
+}
+
 html[dir="rtl"] body {
-  font-family: Tahoma, Arial, sans-serif;
+  font-family: 'Cairo', 'Tajawal', -apple-system, BlinkMacSystemFont, 'Geeza Pro', 'SF Arabic', sans-serif;
 }
 
 html[dir="rtl"] h1,
@@ -7,14 +18,12 @@ html[dir="rtl"] h2,
 html[dir="rtl"] h3,
 html[dir="rtl"] .display,
 html[dir="rtl"] .program-track-content h3 {
-  font-family: Tahoma, Arial, sans-serif;
   letter-spacing: 0;
 }
 
 html[dir="rtl"] .about-page h1,
 html[dir="rtl"] .about-page h2,
 html[dir="rtl"] .about-page h3 {
-  font-family: Tahoma, Arial, sans-serif;
   letter-spacing: 0;
 }
 
@@ -40,7 +49,6 @@ html[dir="rtl"] .nav {
 
 html[dir="rtl"] .nav a,
 html[dir="rtl"] .language-switch {
-  font-family: Tahoma, Arial, sans-serif;
   font-size: 10px;
   letter-spacing: 0;
 }
