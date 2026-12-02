@@ -368,6 +368,20 @@ test('registration pages show a closed notice and no longer accept submissions',
   assert.match(pages[1], /href="sponsors\.html"[^>]*>استكشفوا شركاءنا<\/a>/);
 });
 
+test('fee pages show a closed notice in both languages', async () => {
+  const [englishPage, arabicPage] = await Promise.all([
+    readFile(new URL('../fees.html', import.meta.url), 'utf8'),
+    readFile(new URL('../ar/fees.html', import.meta.url), 'utf8')
+  ]);
+
+  assert.match(englishPage, /<h1>Participation fees are <em>closed<\/em><\/h1>/);
+  assert.match(englishPage, /Registration for this edition has closed, and participation fee information is no longer available\./);
+  assert.match(arabicPage, /<h1>أُغلقت صفحة <em>رسوم الاشتراك<\/em><\/h1>/);
+  assert.match(arabicPage, /أُغلق التسجيل لهذه النسخة، ولم تعد معلومات رسوم المشاركة متاحة\./);
+  assert.doesNotMatch(englishPage, /coming soon|Fee details will be announced/i);
+  assert.doesNotMatch(arabicPage, /قريبًا|تفاصيل الرسوم ستُعلن لاحقًا/);
+});
+
 test('homepage hero identifies the third edition', async () => {
   const pages = await Promise.all([
     readFile(new URL('../index.html', import.meta.url), 'utf8'),
