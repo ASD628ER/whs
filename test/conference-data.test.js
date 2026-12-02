@@ -341,33 +341,16 @@ test('program rendering uses safe DOM APIs instead of HTML-parsing sinks', async
   );
 });
 
-test('registration inputs constrain names, organizations, job titles, and phone numbers', async () => {
+test('registration pages show a closed notice and no longer accept submissions', async () => {
   const pages = await Promise.all([
     readFile(new URL('../registration.html', import.meta.url), 'utf8'),
     readFile(new URL('../ar/registration.html', import.meta.url), 'utf8')
   ]);
-  const validSamples = {
-    'full-name': ['Aisha Smith', 'مها عبد الله'],
-    organization: ['Health & Wellness', 'مستشفى السلام'],
-    'job-title': ['Women’s Health Specialist', 'استشارية نساء'],
-    phone: ['+201012345678', '+٢٠١٠١٢٣٤٥٦٧٨']
-  };
 
+  assert.match(pages[0], /<div class="registration-closed" role="status">\s*Thank you for your interest\. Registration is now closed\./i);
+  assert.match(pages[1], /<div class="registration-closed" role="status">شكرًا لاهتمامكم\. تم قفل التسجيل\.<\/div>/);
   for (const html of pages) {
-    for (const [id, samples] of Object.entries(validSamples)) {
-      const input = [...html.matchAll(/<input\b[^>]*>/gi)]
-        .map(match => match[0])
-        .find(tag => new RegExp(`\\bid="${id}"`, 'i').test(tag));
-      assert.ok(input, `missing ${id} field`);
-
-      const maxLength = Number(input.match(/\bmaxlength="(\d+)"/i)?.[1]);
-      const pattern = input.match(/\bpattern="([^"]+)"/i)?.[1]?.replaceAll('&amp;', '&');
-      assert.ok(maxLength > 0, `missing maxlength on ${id}`);
-      assert.ok(pattern, `missing pattern on ${id}`);
-      const validator = new RegExp(`^(?:${pattern})$`, 'v');
-      assert.ok(samples.every(sample => validator.test(sample)), `valid ${id} samples should pass`);
-      assert.ok(!validator.test('<img src=x>'), `markup should not pass ${id} validation`);
-    }
+    assert.doesNotMatch(html, /<form\b|data-registration-form/i);
   }
 });
 

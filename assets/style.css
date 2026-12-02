@@ -1707,6 +1707,16 @@ h1 em {
   gap: 18px;
 }
 
+.registration-closed {
+  display: grid;
+  min-height: 120px;
+  place-items: center;
+  color: var(--plum);
+  font-size: clamp(20px, 2.5vw, 28px);
+  font-weight: 700;
+  text-align: center;
+}
+
 .field {
   display: flex;
   flex-direction: column;
