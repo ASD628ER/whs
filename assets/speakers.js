@@ -47,8 +47,33 @@ function slug(value) {
     .replace(/^-|-$/g, '');
 }
 
+function cleanPersonText(value) {
+  if (typeof value !== 'string') return '';
+  return value
+    .replace(/[.;،؛]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 function sessionAnchor(day, track, session) {
   return `agenda-session-${slug(`${day.id}-${track.id}-${session.time}-${session.title.en}`)}`;
+}
+
+function positionRank(person) {
+  const position = `${person.title || ''} ${person.affiliation || ''} ${person.name || ''}`.toUpperCase();
+
+  if (position.includes('CONFERENCE PRESIDENT') && !position.includes('VICE')) return 0;
+  if (position.includes('VICE PRESIDENT') || position.includes('DEPUTY PRESIDENT')) return 1;
+  if (/(^| )PRESIDENT($|[,; ])/i.test(position) || position.includes('DEAN')) return 2;
+  if (position.includes('DIRECTOR') || position.includes('HEAD') || position.includes('CHAIRMAN')) return 3;
+  if (position.includes('PROFESSOR') || position.includes('PROF.') || position.includes('EMERITUS')) return 4;
+  if (position.includes('SENIOR CONSULTANT')) return 5;
+  if (position.includes('CONSULTANT')) return 6;
+  if (position.includes('MAJ. GEN')) return 7;
+  if (position.includes('BRIG. GEN') || position.includes('GENERAL')) return 8;
+  if (position.includes('COL.')) return 9;
+  if (position.includes('LT. COL')) return 10;
+  return 11;
 }
 
 function buildPeople(agenda) {
@@ -84,18 +109,22 @@ function buildPeople(agenda) {
     });
   });
 
-  return [...people.values()].sort((a, b) =>
-    a.name.localeCompare(b.name, locale === 'ar' ? 'ar' : 'en')
-  );
+  return [...people.values()].sort((a, b) => {
+    const rankDifference = positionRank(a) - positionRank(b);
+    if (rankDifference !== 0) return rankDifference;
+    return a.name.localeCompare(b.name, locale === 'ar' ? 'ar' : 'en');
+  });
 }
 
 function createPersonCard(person) {
   const card = element('article', 'speaker-card');
   const copy = element('div', 'speaker-copy');
 
-  copy.append(element('h3', '', person.name));
-  if (person.title) copy.append(element('p', 'speaker-title', person.title));
-  if (person.affiliation) copy.append(element('p', 'speaker-affiliation', person.affiliation));
+  copy.append(element('h3', '', cleanPersonText(person.name)));
+  const title = cleanPersonText(person.title);
+  const affiliation = cleanPersonText(person.affiliation);
+  if (title) copy.append(element('p', 'speaker-title', title));
+  if (affiliation) copy.append(element('p', 'speaker-affiliation', affiliation));
 
   const roleNames = [...person.roles].map(role => labels[locale].roles[role]).join(' · ');
   if (roleNames) copy.append(element('p', 'speaker-role', roleNames));

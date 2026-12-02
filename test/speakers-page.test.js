@@ -51,3 +51,19 @@ test('speakers pages use the text-only dynamic implementation', async () => {
   assert.match(script, /createPersonCard/);
   assert.match(script, /speaker-card/);
 });
+
+test('speakers are ordered by professional position before name', async () => {
+  const script = await readFile(new URL('../assets/speakers.js', import.meta.url), 'utf8');
+  assert.match(script, /function positionRank/);
+  assert.match(script, /rankDifference/);
+  assert.match(script, /positionRank\(a\) - positionRank\(b\)/);
+});
+
+test('speaker card text removes dots and commas', async () => {
+  const script = await readFile(new URL('../assets/speakers.js', import.meta.url), 'utf8');
+  assert.match(script, /function cleanPersonText/);
+  assert.match(script, /\[\.;\u060C\u061B\]/);
+  assert.match(script, /cleanPersonText\(person\.name\)/);
+  assert.match(script, /cleanPersonText\(person\.title\)/);
+  assert.match(script, /cleanPersonText\(person\.affiliation\)/);
+});
