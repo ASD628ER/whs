@@ -394,6 +394,31 @@ test('program pages omit the program update notice in both languages', async () 
   }
 });
 
+test('Arabic pages omit small introductory labels', async () => {
+  const pages = (await htmlFiles()).filter(pageUrl => (
+    pageUrl.pathname.includes('/ar/') || pageUrl.pathname.endsWith('/program-ar.html')
+  ));
+  const introLabelClass = /\bclass=["'][^"']*\b(?:eyebrow|section-label|cinematic-kicker|about-hero-overline|official-authority-kicker|official-sector-kicker|organizer-label)\b/i;
+
+  for (const pageUrl of pages) {
+    const html = await readFile(pageUrl, 'utf8');
+    assert.doesNotMatch(html, introLabelClass, `small introductory label remains in ${pageUrl.pathname}`);
+  }
+});
+
+test('English pages omit small introductory labels', async () => {
+  const pages = await htmlFiles();
+  const introLabelClass = /\bclass=["'][^"']*\b(?:eyebrow|section-label|cinematic-kicker|about-hero-overline|official-authority-kicker|official-sector-kicker|organizer-label)\b/i;
+
+  for (const pageUrl of pages) {
+    const html = await readFile(pageUrl, 'utf8');
+    if (!/<html\b[^>]*\blang=["']en["']/i.test(html)) {
+      continue;
+    }
+    assert.doesNotMatch(html, introLabelClass, `small introductory label remains in ${pageUrl.pathname}`);
+  }
+});
+
 test('homepage hero identifies the third edition', async () => {
   const pages = await Promise.all([
     readFile(new URL('../index.html', import.meta.url), 'utf8'),
