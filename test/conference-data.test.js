@@ -354,7 +354,13 @@ test('registration pages show a closed notice and no longer accept submissions',
   );
   assert.equal((pages[0].match(/Thank you for your interest/g) ?? []).length, 1);
   assert.match(pages[0], /href="fees\.html"[^>]*>View Participation Fees<\/a>/);
-  assert.match(pages[1], /<div class="registration-closed" role="status">شكرًا لاهتمامكم\. تم قفل التسجيل\.<\/div>/);
+  assert.match(pages[1], /<h1>تم قفل التسجيل<\/h1>/);
+  assert.match(
+    pages[1],
+    /شكرًا لاهتمامكم بالمؤتمر الطبي لصحة المرأة\. نود إعلامكم بأن التسجيل لهذه النسخة قد أُغلق رسميًا\./
+  );
+  assert.equal((pages[1].match(/شكرًا لاهتمامكم بالمؤتمر الطبي لصحة المرأة/g) ?? []).length, 1);
+  assert.match(pages[1], /href="fees\.html"[^>]*>الاطلاع على رسوم الاشتراك<\/a>/);
   for (const html of pages) {
     assert.doesNotMatch(html, /<form\b|data-registration-form/i);
   }

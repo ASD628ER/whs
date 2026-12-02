@@ -65,6 +65,10 @@ html[dir="rtl"] .program-update {
   text-align: right;
 }
 
+html[dir="rtl"] .page-hero .registration-closed-content {
+  text-align: center;
+}
+
 html[dir="rtl"] .hero-actions {
   justify-content: flex-start;
 }
