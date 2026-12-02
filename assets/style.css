@@ -2413,19 +2413,31 @@ footer {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  align-self: center;
+  justify-self: center;
+  text-align: center;
 }
 
-.organizer-page-logo {
+.organizer-page-brand > .organizer-page-logo {
   display: block;
-  width: min(100%, 220px);
+  width: auto;
   height: auto;
-  max-height: 162px;
+  max-width: 200px;
+  max-height: 90px;
   margin-inline: auto;
   object-fit: contain;
 }
 
 .organizer-page-brand .display {
   text-align: center;
+}
+
+@media (max-width: 760px) {
+  .organizer-page-brand > .organizer-page-logo {
+    max-width: 160px;
+    max-height: 75px;
+  }
 }
 
 /* HOME — WELCOME WIDTH FIX */
