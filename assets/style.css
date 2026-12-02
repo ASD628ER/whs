@@ -400,6 +400,17 @@ img {
   overflow: hidden;
 }
 
+.hero-home {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 250, 247, .86) 0%,
+      rgba(255, 250, 247, .64) 48%,
+      rgba(255, 250, 247, .2) 100%
+    ),
+    url("hero/Pastel%20Nile%20Skyline%20at%20Sunrise.png") center / cover no-repeat;
+}
+
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -484,29 +495,6 @@ img {
   animation: none;
 }
 
-.hero h1 .hero-title-shine::after {
-  position: absolute;
-  inset: 0;
-  content: attr(data-text);
-  color: transparent;
-  background-image: linear-gradient(
-    105deg,
-    transparent 44%,
-    rgb(255 255 255 / 20%) 48%,
-    rgb(255 255 255 / 56%) 50%,
-    rgb(255 255 255 / 20%) 52%,
-    transparent 56%
-  );
-  background-size: 250% 100%;
-  background-position: 100% 50%;
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 1px rgb(255 255 255 / 10%);
-  pointer-events: none;
-  animation: heroTitleEdgeShine 8s ease-in-out infinite;
-}
-
 .page-title-shine-word {
   position: relative;
   display: inline-block;
@@ -533,7 +521,7 @@ img {
   -webkit-text-fill-color: transparent;
   text-shadow: none;
   pointer-events: none;
-  animation: heroTitleEdgeShine 8s ease-in-out infinite;
+  animation: pageTitleEdgeShine 8s ease-in-out infinite;
 }
 
 h1 {
@@ -555,10 +543,6 @@ h1 em {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero h1 .hero-title-shine::after {
-    animation: none;
-  }
-
   .page-title-shine-word::after {
     animation: none;
   }
@@ -833,6 +817,15 @@ h1 em {
   max-width: 700px;
 
   margin: 0 auto 38px;
+}
+
+.event-heading-hieroglyphs {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold);
+  font-size: clamp(13px, 1.5vw, 19px);
+  line-height: 1.6;
+  letter-spacing: .04em;
 }
 
 .section-label {
@@ -2095,6 +2088,18 @@ footer {
     padding: 135px 0 65px;
   }
 
+  .hero-home {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(255, 250, 247, .9) 0%,
+        rgba(255, 250, 247, .76) 48%,
+        rgba(255, 250, 247, .52) 100%
+      ),
+      url("hero/Pastel%20Nile%20Skyline%20at%20Sunrise.png");
+    background-position: center, 68% center;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
   }
@@ -2586,7 +2591,7 @@ footer {
   }
 }
 
-@keyframes heroTitleEdgeShine {
+@keyframes pageTitleEdgeShine {
   0%,
   18% {
     background-position: 100% 50%;

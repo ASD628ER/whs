@@ -114,7 +114,6 @@ html[dir="rtl"] .about-summit-section .stats span {
   line-height: 1.7;
 }
 
-html[dir="rtl"] .hero h1 .hero-title-shine::after,
 html[dir="rtl"] .page-title-shine-word::after {
   animation-name: rtlTitleShine;
 }
@@ -132,7 +131,6 @@ html[dir="rtl"] .page-title-shine-word::after {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html[dir="rtl"] .hero h1 .hero-title-shine::after,
   html[dir="rtl"] .page-title-shine-word::after {
     animation: none;
   }
