@@ -1,0 +1,327 @@
+/* =========================================================
+   WHS EGYPT 2026
+   PROGRAM PAGE
+========================================================= */
+
+.program-page-hero {
+  padding-bottom: 95px;
+}
+
+.program-page-hero p {
+  max-width: 700px;
+}
+
+.program-overview {
+  padding: 105px 0;
+  background: #fff;
+}
+
+.program-overview-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+  gap: clamp(24px, 5vw, 70px);
+  align-items: end;
+  margin-bottom: 70px;
+}
+
+.program-overview-heading h2 {
+  margin: 12px 0 0;
+  font:
+    500 clamp(38px, 5vw, 62px) / 1.05
+    "Playfair Display", serif;
+  color: var(--deep);
+  letter-spacing: -.025em;
+}
+
+.program-overview-heading h2 em {
+  color: var(--pink);
+  font-style: italic;
+}
+
+.program-overview-heading > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.program-tracks-section {
+  border-top: 1px solid var(--line);
+}
+
+.program-tracks-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.program-tracks-heading h3 {
+  margin: 10px 0 0;
+  font:
+    500 clamp(30px, 4vw, 48px) / 1.05
+    "Playfair Display", serif;
+  color: var(--deep);
+}
+
+.program-tracks-heading h3 em {
+  color: var(--pink);
+  font-style: italic;
+}
+
+.program-track-count {
+  flex-shrink: 0;
+  color: var(--pink);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.program-tracks {
+  border-bottom: 1px solid var(--line);
+}
+
+.program-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr);
+  gap: clamp(16px, 3vw, 35px);
+  padding: clamp(20px, 3vw, 30px) 0;
+  border-bottom: 1px solid var(--line);
+  transition:
+    background-color .25s ease,
+    padding-left .25s ease,
+    padding-right .25s ease;
+}
+
+.program-track:last-child {
+  border-bottom: 0;
+}
+
+.program-track.has-image {
+  cursor: default;
+}
+
+.program-track:hover {
+  background: #fff7fa;
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+.program-track-number {
+  align-self: start;
+  padding-top: 3px;
+  color: var(--pink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.program-track-content {
+  min-width: 0;
+}
+
+.program-track-content h3 {
+  margin: 0 0 9px;
+  color: var(--plum);
+  font:
+    500 clamp(22px, 2.5vw, 30px) / 1.2
+    "Playfair Display", serif;
+}
+
+.program-track-content p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  direction: rtl;
+  text-align: left;
+}
+
+.program-update {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 40px;
+  padding: 30px 0 0;
+}
+
+.program-update-label {
+  color: var(--pink);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+
+.program-update p {
+  margin: 0;
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   FLOATING IMAGE BUBBLE
+========================================================= */
+
+.program-floating-preview {
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  width: 320px;
+  height: 215px;
+
+  display: none;
+
+  overflow: hidden;
+
+  background: #fff;
+
+  border: 1px solid rgba(101, 29, 66, .18);
+  border-radius: 20px;
+
+  box-shadow:
+    0 25px 70px rgba(53, 23, 37, .30);
+
+  z-index: 999999;
+
+  pointer-events: none;
+
+  transform:
+    scale(.92)
+    translateY(10px);
+
+  opacity: 0;
+}
+
+.program-floating-preview.is-visible {
+  display: block;
+
+  animation:
+    programBubbleIn .18s ease forwards;
+}
+
+.program-floating-preview img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+@keyframes programBubbleIn {
+
+  from {
+    opacity: 0;
+
+    transform:
+      scale(.92)
+      translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      scale(1)
+      translateY(0);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 760px) {
+
+  .program-page-hero {
+    padding-bottom: 70px;
+  }
+
+  .program-overview {
+    padding: 75px 0;
+  }
+
+  .program-overview-heading {
+    display: block;
+    margin-bottom: 50px;
+  }
+
+  .program-overview-heading > p {
+    margin-top: 25px;
+    max-width: 650px;
+  }
+
+  .program-tracks-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 25px 0;
+  }
+
+  .program-track {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .program-track:hover {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .program-track-number {
+    font-size: 10px;
+  }
+
+  .program-track-content h3 {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .program-track-content p {
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .program-update {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-top: 25px;
+  }
+
+  .program-floating-preview {
+    display: none !important;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .program-track {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .program-track-content h3 {
+    font-size: 20px;
+  }
+
+  .program-track-content p {
+    font-size: 11px;
+  }
+
+}

@@ -1,0 +1,106 @@
+{
+  "tiers": [
+    {
+      "id": "platinum",
+      "name": {
+        "en": "Platinum",
+        "ar": "البلاتيني"
+      },
+      "sponsors": ["Marcyrl Group"]
+    },
+    {
+      "id": "gold",
+      "name": {
+        "en": "Gold",
+        "ar": "الذهبي"
+      },
+      "sponsors": ["Astellas", "Roche", "Novartis", "Sanofi", "EVA Pharma"]
+    },
+    {
+      "id": "silver",
+      "name": {
+        "en": "Silver",
+        "ar": "الفضي"
+      },
+      "sponsors": ["Johnson & Johnson", "Pfizer", "AstraZeneca"]
+    },
+    {
+      "id": "bronze",
+      "name": {
+        "en": "Bronze",
+        "ar": "البرونزي"
+      },
+      "sponsors": [
+        "AMOUN",
+        "HPG",
+        "Alfa Labs",
+        "Alfa Medical Group (AMG)",
+        "Alfa Scan",
+        "Servier",
+        "Viatris",
+        "Nerhadou",
+        "Bayer",
+        "ACDIMA International Trading (AIT)",
+        "Pharco",
+        "Minapharm"
+      ]
+    },
+    {
+      "id": "supporting",
+      "name": {
+        "en": "Supporting Sponsor",
+        "ar": "الراعي الداعم"
+      },
+      "sponsors": [
+        "Macro Pharmaceuticals",
+        "EIPICO 3",
+        "Boehringer Ingelheim",
+        "Arab Engineering Office"
+      ]
+    }
+  ],
+  "unclassifiedProjectLogos": [
+    "Partner01.svg",
+    "Partner02.svg.webp",
+    "Partner03.svg.webp",
+    "Partner04.svg",
+    "Partner05.webp",
+    "Partner06.webp",
+    "Partner07.svg.webp",
+    "Partner08.webp",
+    "Partner09.webp",
+    "Partner10.svg.webp",
+    "Partner11.webp",
+    "Partner12.svg.webp",
+    "Partner13.webp",
+    "Partner14.svg",
+    "Partner15.webp"
+  ],
+  "sponsorLogos": {
+    "Alfa Labs": "alfa-labs.webp",
+    "Alfa Medical Group (AMG)": "alfa-medical-group.webp",
+    "ACDIMA International Trading (AIT)": "acdima-international-trading.webp",
+    "AMOUN": "amoun.webp",
+    "Arab Engineering Office": "arab-engineering-office.png",
+    "Astellas": "astellas.webp",
+    "AstraZeneca": "astrazeneca.webp",
+    "Bayer": "bayer.webp",
+    "Johnson & Johnson": "johnson-and-johnson.webp",
+    "EVA Pharma": "eva-pharma.webp",
+    "EIPICO 3": "eipico-3.webp",
+    "HPG": "hpg.jpeg",
+    "Novartis": "novartis.webp",
+    "Roche": "roche.webp",
+    "Marcyrl Group": "marcyrl-group.webp",
+    "Macro Pharmaceuticals": "macro-pharmaceuticals.webp",
+    "Alfa Scan": "alfa-scan.webp",
+    "Minapharm": "minapharm.webp",
+    "Nerhadou": "nerhadou.webp",
+    "Pharco": "pharco.webp",
+    "Pfizer": "pfizer.webp",
+    "Sanofi": "sanofi.webp",
+    "Servier": "servier.webp",
+    "Viatris": "viatris.webp",
+    "Boehringer Ingelheim": "boehringer-ingelheim.webp"
+  }
+}

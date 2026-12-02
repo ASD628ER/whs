@@ -1,0 +1,469 @@
+.agenda-content {
+  padding-top: 38px;
+  padding-bottom: 88px;
+}
+
+.agenda-day-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.agenda-day-tab {
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+
+.agenda-day-tab[aria-selected="true"] {
+  border-color: var(--plum);
+  background: var(--plum);
+  color: #fff;
+}
+
+.agenda-day-tab:focus-visible,
+.agenda-track-link:focus-visible,
+.agenda-session-details summary:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 3px;
+}
+
+.agenda-day-panel[hidden] {
+  display: none;
+}
+
+.agenda-day-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-day-heading h2 {
+  margin: 0;
+  color: var(--plum);
+  font-size: clamp(26px, 3.5vw, 36px);
+}
+
+.agenda-day-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.agenda-track-navigation {
+  position: sticky;
+  top: 82px;
+  z-index: 20;
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 4px;
+  padding: 2px 2px 10px;
+  background: rgba(255, 250, 247, .96);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+}
+
+.agenda-track-link {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--deep);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.agenda-track-link:hover {
+  border-color: var(--pink);
+  color: var(--plum);
+}
+
+.agenda-track-count {
+  display: inline-grid;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--plum);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.agenda-track {
+  padding-top: 22px;
+  scroll-margin-top: 92px;
+}
+
+.agenda-track-title {
+  margin: 0 0 10px;
+  color: var(--plum);
+  font-size: 20px;
+}
+
+.agenda-sessions {
+  display: grid;
+  gap: 8px;
+}
+
+.agenda-session {
+  --agenda-accent: var(--plum);
+  display: grid;
+  grid-template-columns: minmax(112px, 145px) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--agenda-accent);
+  border-radius: 9px;
+  background: #fff;
+}
+
+.agenda-session--break,
+.agenda-session--registration {
+  --agenda-accent: #789087;
+  background: #f8faf9;
+}
+
+.agenda-session--symposium {
+  --agenda-accent: #a58c64;
+}
+
+.agenda-session--workshop,
+.agenda-session--masterclass {
+  --agenda-accent: #557c85;
+}
+
+.agenda-session--president {
+  grid-template-columns: 145px minmax(0, 1fr);
+  align-items: stretch;
+  padding: 12px;
+  border-inline-start-width: 4px;
+  border-color: rgba(101, 29, 66, .2);
+  background: linear-gradient(110deg, #fff 54%, #fff8fb 100%);
+  box-shadow: 0 14px 34px rgba(53, 23, 37, .08);
+}
+
+.agenda-president-session-body {
+  display: grid;
+  grid-template-columns: minmax(280px, 1.1fr) minmax(220px, .9fr);
+  gap: 12px;
+  min-width: 0;
+}
+
+.conference-president-card {
+  display: grid;
+  grid-template-columns: 138px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  min-height: 210px;
+  padding: 12px;
+  border: 1px solid rgba(101, 29, 66, .16);
+  border-radius: 9px;
+  background: #fff;
+}
+
+.conference-president-image {
+  width: 138px;
+  height: 186px;
+  border-radius: 7px;
+  background: #f7edf1;
+  object-fit: contain;
+  object-position: center;
+}
+
+.conference-president-copy {
+  min-width: 0;
+}
+
+.conference-president-kicker {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--pink);
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.conference-president-copy h3 {
+  margin: 0;
+  color: var(--plum);
+  font-size: clamp(20px, 2.4vw, 30px);
+  line-height: 1.2;
+}
+
+.conference-president-copy p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.agenda-session-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.agenda-session-time {
+  color: var(--agenda-accent);
+  font-size: 14px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.agenda-session-type {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--agenda-accent);
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.agenda-session-content {
+  min-width: 0;
+}
+
+.agenda-session-title {
+  margin: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.agenda-session-people {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.agenda-person-preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 220px;
+}
+
+.agenda-person-preview-image {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(101, 29, 66, .12);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.agenda-person-preview-more {
+  color: var(--plum);
+  font-weight: 700;
+}
+
+.agenda-session-details {
+  margin-top: 9px;
+  border-top: 1px solid var(--line);
+}
+
+.agenda-session-details > summary {
+  padding-top: 9px;
+  color: var(--plum);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.agenda-session-description {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.agenda-session-people-group {
+  margin-top: 14px;
+}
+
+.agenda-session-people-group h5 {
+  margin: 0 0 6px;
+  color: var(--plum);
+  font-size: 13px;
+}
+
+.agenda-session-people-group ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 8px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agenda-session-people-group li {
+  display: grid;
+  gap: 2px;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.agenda-session-people-group li.agenda-person-card {
+  grid-template-columns: 58px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--ivory);
+}
+
+.agenda-person-image {
+  width: 58px;
+  height: 68px;
+  border-radius: 6px;
+  object-fit: cover;
+  object-position: center 20%;
+  background: #fff;
+}
+
+.agenda-person-copy {
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.agenda-person-details {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.agenda-person-time {
+  color: var(--agenda-accent);
+  font-size: 11px;
+  font-weight: 700;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.agenda-person-talk {
+  color: var(--plum);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.agenda-load-error {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--plum);
+}
+
+@media (max-width: 640px) {
+  .agenda-content {
+    padding-top: 28px;
+    padding-bottom: 64px;
+  }
+
+  .agenda-day-tabs {
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .agenda-day-tab {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+
+  .agenda-day-heading {
+    display: block;
+    padding-bottom: 14px;
+  }
+
+  .agenda-day-heading p {
+    margin-top: 4px;
+  }
+
+  .agenda-track {
+    padding-top: 18px;
+    scroll-margin-top: 72px;
+  }
+
+  .agenda-track-title {
+    font-size: 18px;
+  }
+
+  .agenda-session {
+    grid-template-columns: minmax(86px, 104px) minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px 11px;
+  }
+
+  .agenda-session--president {
+    grid-template-columns: 86px minmax(0, 1fr);
+  }
+
+  .agenda-president-session-body {
+    grid-template-columns: 1fr;
+  }
+
+  .conference-president-card {
+    grid-template-columns: 92px minmax(0, 1fr);
+    min-height: 136px;
+  }
+
+  .conference-president-image {
+    width: 92px;
+    height: 112px;
+  }
+
+  .conference-president-copy h3 {
+    font-size: 17px;
+  }
+
+  .agenda-session-time {
+    font-size: 12px;
+  }
+
+  .agenda-session-type {
+    padding: 4px 7px;
+    font-size: 10px;
+  }
+
+  .agenda-session-title {
+    font-size: 15px;
+  }
+}

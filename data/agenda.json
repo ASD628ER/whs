@@ -1,0 +1,2485 @@
+{
+  "days": [
+    {
+      "id": "day-1",
+      "date": "2026-12-05",
+      "weekday": {
+        "en": "Saturday",
+        "ar": "السبت"
+      },
+      "title": {
+        "en": "Day 1",
+        "ar": "اليوم الأول"
+      },
+      "tracks": [
+        {
+          "id": "opening",
+          "name": {
+            "en": "Registration and opening programme",
+            "ar": "التسجيل والبرنامج الافتتاحي"
+          },
+          "sessions": [
+            {
+              "time": "08:30-09:30",
+              "title": {
+                "en": "Registration",
+                "ar": "التسجيل"
+              },
+              "type": "registration",
+              "pages": [
+                3
+              ]
+            },
+            {
+              "time": "09:30-10:00",
+              "title": {
+                "en": "Soft Opening & Welcome Remarks by the Conference President",
+                "ar": "الافتتاح الترحيبي وكلمة رئيس المؤتمر"
+              },
+              "type": "opening",
+              "pages": [
+                3
+              ],
+              "speakers": [
+                {
+                  "name": "MAJ. GEN. DR. NABIL FEKRY",
+                  "title": "Conference President",
+                  "image": "/assets/speakers/nabil-fekry-president.webp",
+                  "imageVerification": {
+                    "source": "User-provided official portrait",
+                    "status": "verified-by-user",
+                    "identityMatch": "The user identified this portrait as MAJ. GEN. DR. NABIL FEKRY."
+                  }
+                },
+                {
+                  "name": "PROF. DR. YAHYA ZAKARIA AHMED EID",
+                  "image": "/assets/speakers/prof-dr-yahya-zakaria-ahmed-eid-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "President of Kafrelsheikh University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. MOHAMED EL-SHENNAWY",
+                  "image": "/assets/speakers/prof-dr-mohamed-el-shennawy-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "EXECUTIVE OFFICER; President of Galala University"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED ABDELAZIM",
+                  "image": "/assets/speakers/prof-dr-mohamed-abdelazim-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "President of Mansoura National University; PROF. DR. MOHAMED DIAA"
+                },
+                {
+                  "name": "PROF. DR. NASSER ABDEL-BARY",
+                  "image": "/assets/speakers/prof-dr-nasser-abdel-bary-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "EXECUTIVE OFFICER; President of University of Sadat City"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED DIAA",
+                  "image": "/assets/speakers/prof-dr-mohamed-diaa-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "PROF. DR. MOHAMED EL-SHENNAWY; President of Galala University"
+                }
+              ],
+              "panelists": [
+                {
+                  "name": "MAJ. GEN. DR. NABIL FEKRY",
+                  "image": "/assets/speakers/nabil-fekry-president.webp",
+                  "imageVerification": {
+                    "source": "User-provided official portrait",
+                    "status": "verified-by-user",
+                    "identityMatch": "The user identified this portrait as MAJ. GEN. DR. NABIL FEKRY."
+                  },
+                  "affiliation": "UNIVERSITY PRESIDENTS’"
+                }
+              ]
+            },
+            {
+              "time": "10:00-11:00",
+              "title": {
+                "en": "Empowering Women Through Higher Education: Leadership, Innovation and Future Opportunities - University Presidents' Forum",
+                "ar": "تمكين المرأة من خلال التعليم العالي: القيادة والابتكار والفرص المستقبلية - ملتقى رؤساء الجامعات"
+              },
+              "type": "panel",
+              "pages": [
+                3
+              ],
+              "panelists": [
+                {
+                  "name": "PROF. DR. MOHEB EL-RAFEI",
+                  "title": "President",
+                  "affiliation": "Al May University in Cairo",
+                  "image": "/assets/speakers/moheb-el-rafie-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AHMED SAMEH FARID",
+                  "title": "President",
+                  "affiliation": "Newgiza University",
+                  "image": "/assets/speakers/ahmed-sameh-farid-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. REDA HEGAZY",
+                  "title": "President",
+                  "affiliation": "Al Ryada University",
+                  "image": "/assets/speakers/reda-hegazy-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "MAJ. GEN. DR. NABIL FEKRY",
+                  "image": "/assets/speakers/nabil-fekry-president.webp",
+                  "imageVerification": {
+                    "source": "User-provided official portrait",
+                    "status": "verified-by-user",
+                    "identityMatch": "The user identified this portrait as MAJ. GEN. DR. NABIL FEKRY."
+                  },
+                  "affiliation": "UNIVERSITY PRESIDENTS’"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. AHMED FARAG EL KASED",
+                  "title": "President",
+                  "affiliation": "Menoufia University",
+                  "image": "/assets/speakers/ahmed-farag-el-kased-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MAHMOUD SEDIK",
+                  "title": "President",
+                  "affiliation": "Al-Azhar University",
+                  "image": "/assets/speakers/mahmoud-sedik-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOHAMED ABDELAZIM",
+                  "title": "President",
+                  "affiliation": "Mansoura National University",
+                  "image": "/assets/speakers/mohamed-abdelazim-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOHAMED DIAA",
+                  "title": "President",
+                  "affiliation": "Ain Shams University",
+                  "image": "/assets/speakers/mohamed-diaa-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOHAMED EL-SHENNAWY",
+                  "title": "President",
+                  "affiliation": "Galala University",
+                  "image": "/assets/speakers/mohamed-el-shennawy-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. NASSER ABDEL-BARY",
+                  "title": "President",
+                  "affiliation": "University of Sadat City",
+                  "image": "/assets/speakers/nasser-abdel-bary-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. YAHYA ZAKARIA AHMED EID",
+                  "title": "President",
+                  "affiliation": "Kafrelsheikh University",
+                  "image": "/assets/speakers/yahya-ahmed-eid-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, institution and portrait are aligned on the same source row."
+                  }
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "COL. DR. HESHAM SWEELAM",
+                  "title": "Conference Executive Officer",
+                  "image": "/assets/speakers/hesham-sweelam-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, conference role and portrait are aligned on the source margin."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOHAMED EL-SHENNAWY",
+                  "image": "/assets/speakers/prof-dr-mohamed-el-shennawy-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "EXECUTIVE OFFICER; President of Galala University"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED ABDELAZIM",
+                  "image": "/assets/speakers/prof-dr-mohamed-abdelazim-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "President of Mansoura National University; PROF. DR. MOHAMED DIAA"
+                },
+                {
+                  "name": "PROF. DR. NASSER ABDEL-BARY",
+                  "image": "/assets/speakers/prof-dr-nasser-abdel-bary-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "EXECUTIVE OFFICER; President of University of Sadat City"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED DIAA",
+                  "image": "/assets/speakers/prof-dr-mohamed-diaa-page-03.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 3",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "PROF. DR. MOHAMED EL-SHENNAWY; President of Galala University"
+                }
+              ]
+            },
+            {
+              "time": "11:00-01:00",
+              "title": {
+                "en": "Opening Ceremony",
+                "ar": "حفل الافتتاح"
+              },
+              "type": "opening",
+              "pages": [
+                4
+              ],
+              "speakers": [
+                {
+                  "name": "MAJ. GEN. DR. NABIL FEKRY",
+                  "title": "Conference President",
+                  "image": "/assets/speakers/nabil-fekry-president.webp",
+                  "imageVerification": {
+                    "source": "User-provided official portrait",
+                    "status": "verified-by-user",
+                    "identityMatch": "The user identified this portrait as MAJ. GEN. DR. NABIL FEKRY."
+                  }
+                }
+              ]
+            },
+            {
+              "time": "01:00-01:30",
+              "title": {
+                "en": "Coffee Break",
+                "ar": "استراحة قهوة"
+              },
+              "type": "break",
+              "pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hall-a",
+          "name": {
+            "en": "Hall A",
+            "ar": "القاعة A"
+          },
+          "sessions": [
+            {
+              "time": "01:30-03:00",
+              "title": {
+                "en": "Cardiovascular Health in Women: Challenges During Pregnancy and Beyond",
+                "ar": "صحة القلب والأوعية الدموية لدى المرأة: تحديات الحمل وما بعده"
+              },
+              "type": "session",
+              "pages": [
+                5,
+                6,
+                7
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. AHMED EMAD",
+                  "title": "Consultant of Cardiology & Interventions",
+                  "affiliation": "Military Medical Academy",
+                  "image": "/assets/speakers/ahmed-emad-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AHMED SHAWKY",
+                  "title": "Professor of Cardiology & Vascular Medicine",
+                  "affiliation": "Ain Shams University",
+                  "image": "/assets/speakers/ahmed-shawky-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AMR ELHADIDY",
+                  "title": "Consultant of Cardiology & Critical Care",
+                  "affiliation": "Cairo University",
+                  "image": "/assets/speakers/amr-elhadidy-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AYMAN MORTADA",
+                  "title": "Professor of Cardiovascular Medicine",
+                  "affiliation": "Ain Shams University",
+                  "image": "/assets/speakers/ayman-mortada-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. SAMEH SHAHEEN",
+                  "title": "Professor of Cardiology",
+                  "affiliation": "Ain Shams University",
+                  "image": "/assets/speakers/sameh-shaheen-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. TAREK NAGUIB",
+                  "title": "Consultant of Cardiology, Vascular Medicine & Catheterization",
+                  "image": "/assets/speakers/tarek-naguib-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AHMED ELBARBARY",
+                  "title": "Prof. of Cardiology & Cath",
+                  "affiliation": "MUST University",
+                  "image": "/assets/speakers/ahmed-elbarbary-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AHMED MAGDY",
+                  "title": "Head of Interventional Cardiology Board",
+                  "image": "/assets/speakers/ahmed-magdy-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. AZZA FARAG",
+                  "title": "Professor of Cardiology",
+                  "affiliation": "Cairo University",
+                  "image": "/assets/speakers/azza-farag-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "CAPT. DR. ISLAM SABRY ABDELHAMID EMARA",
+                  "title": "Consultant Cardiologist",
+                  "affiliation": "Egyptian Armed Forces Medical Services",
+                  "image": "/assets/speakers/islam-sabry-emara-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOHAMED ABDELGHANY",
+                  "title": "Professor of Cardiology",
+                  "affiliation": "Kasr Al Ainy, Cairo University",
+                  "image": "/assets/speakers/mohamed-abdelghany-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOSTAFA MOKARAB",
+                  "title": "Professor of Cardiology & Vascular Medicine",
+                  "affiliation": "Al-Azhar University",
+                  "image": "/assets/speakers/mostafa-mokarab-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. SAHAR SHAKER",
+                  "title": "Professor & Head of Pediatric Cardiology",
+                  "affiliation": "Kasr Al Ainy, Cairo University",
+                  "image": "/assets/speakers/sahar-shaker-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. YASSER ELASYED",
+                  "title": "Professor of Cardiology & Vascular Medicine",
+                  "affiliation": "Al-Azhar University",
+                  "image": "/assets/speakers/yasser-elasyed-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 5",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. GAMILA NASR",
+                  "title": "Professor of Cardiovascular Medicine",
+                  "affiliation": "Suez Canal University",
+                  "talk": "Safe Mode of Labour in Cardiac Patients",
+                  "time": "02:20-02:30",
+                  "image": "/assets/speakers/gamila-nasr-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture, time and portrait are aligned on the source row."
+                  }
+                },
+                {
+                  "name": "GEN. DR. BATOOL ISMAIL",
+                  "title": "Senior Consultant of Cardiology",
+                  "affiliation": "Police Medical Services",
+                  "talk": "Peripartum Cardiomyopathy",
+                  "time": "02:30-02:40",
+                  "image": "/assets/speakers/batool-ismail-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture, time and portrait are aligned on the source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. NABIL FARRAG",
+                  "title": "Professor & Former Head of Cardiology",
+                  "affiliation": "Ain Shams University",
+                  "talk": "Chest Pain in Females",
+                  "time": "02:40-03:00",
+                  "image": "/assets/speakers/nabil-farrag-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture, time and portrait are aligned on the source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. GAMAL SHAABAN",
+                  "title": "Former Dean of the National Heart Institute; Professor of Cardiac Electrophysiology & Arrhythmias",
+                  "talk": "Management of Arrhythmias During Pregnancy",
+                  "time": "01:30-01:45",
+                  "image": "/assets/speakers/gamal-shaaban-page-06.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 6",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "GEN. DR. MUSTAFA KHALIFA",
+                  "title": "Head of Cardiology & Cath Lab",
+                  "affiliation": "New Cairo Police Medical Complex",
+                  "talk": "Hypertension in Pregnancy",
+                  "time": "01:45-02:00",
+                  "image": "/assets/speakers/mustafa-khalifa-page-06.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 6",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. SUZANNE BAYOUMY",
+                  "title": "Professor of Cardiology & Vascular Medicine",
+                  "affiliation": "Tanta University",
+                  "talk": "Introduction to Fetal Echo, Do We Really Need to Do It?",
+                  "time": "02:00-02:10",
+                  "image": "/assets/speakers/suzanne-bayoumy-page-06.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 6",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture and portrait are aligned on the source page."
+                  }
+                },
+                {
+                  "name": "PROF. DR. HANY NEMAA ALLAH",
+                  "title": "Professor of Cardiology & Cardiovascular Diseases",
+                  "talk": "Gender Difference in Ischemic Heart Disease",
+                  "time": "02:10-02:20",
+                  "image": "/assets/speakers/hany-nemaa-allah-page-06.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 6",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the source page."
+                  }
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "GEN. DR. GAMAL ABDELHAFEEZ",
+                  "title": "Deputy Head of the Medical Services Sector",
+                  "image": "/assets/speakers/gamal-abdelhafeez-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, pages 5-7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and moderator portrait recur consistently in the same session pages."
+                  }
+                },
+                {
+                  "name": "GEN. DR. BATOOL ISMAIL",
+                  "title": "Senior Consultant of Cardiology",
+                  "affiliation": "Police Medical Services",
+                  "image": "/assets/speakers/batool-ismail-page-05.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, pages 5-7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and moderator portrait recur consistently in the same session pages."
+                  }
+                },
+                {
+                  "name": "PROF. DR. NABIL FARRAG",
+                  "image": "/assets/speakers/prof-dr-nabil-farrag-page-07.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 7",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "Prof. & Former Head of Cardiology, Ain Shams University; Consultant"
+                }
+              ]
+            },
+            {
+              "time": "03:00-03:15",
+              "title": {
+                "en": "ACDIMA International Trading (AIT) Symposium",
+                "ar": "ندوة ACDIMA International Trading (AIT)"
+              },
+              "type": "symposium",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "time": "03:15-03:30",
+              "title": {
+                "en": "Roche Symposium",
+                "ar": "ندوة Roche"
+              },
+              "type": "symposium",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "time": "03:30-03:45",
+              "title": {
+                "en": "Servier Symposium",
+                "ar": "ندوة Servier"
+              },
+              "type": "symposium",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "time": "03:45-04:00",
+              "title": {
+                "en": "Novartis Symposium",
+                "ar": "ندوة Novartis"
+              },
+              "type": "symposium",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "time": "04:00-04:30",
+              "title": {
+                "en": "Marcyrl Symposium",
+                "ar": "ندوة Marcyrl"
+              },
+              "type": "symposium",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "time": "04:30-05:00",
+              "title": {
+                "en": "Sanofi Symposium",
+                "ar": "ندوة Sanofi"
+              },
+              "type": "symposium",
+              "pages": [
+                8
+              ]
+            },
+            {
+              "time": "05:00-06:00",
+              "title": {
+                "en": "Breast Cancer Beyond the Pink Ribbon: From Early Detection to Personalized Care",
+                "ar": "سرطان الثدي وما بعد الشريط الوردي: من الكشف المبكر إلى الرعاية الشخصية"
+              },
+              "type": "session",
+              "pages": [
+                9,
+                10
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. AMR MAHMOUD",
+                  "title": "Professor of Interventional Radiology",
+                  "affiliation": "Ain Shams University",
+                  "image": "/assets/speakers/amr-mahmoud-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. EBTISAM SAAD ELDEEN",
+                  "title": "Professor of Clinical Oncology",
+                  "affiliation": "Kasr Al Ainy Faculty of Medicine, Cairo University",
+                  "image": "/assets/speakers/ebtisam-saad-eldeen-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. EMAD HAMADA",
+                  "title": "Professor of Clinical Oncology",
+                  "affiliation": "Kasr Al Ainy Faculty of Medicine, Cairo University",
+                  "image": "/assets/speakers/emad-hamada-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. HALA AGINA",
+                  "title": "Emeritus Professor of Pathology",
+                  "affiliation": "Benha University",
+                  "image": "/assets/speakers/hala-agina-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MERVAT NAGAR",
+                  "title": "Professor of Radiation Oncology",
+                  "affiliation": "National Cancer Institute (NCI), Cairo University",
+                  "image": "/assets/speakers/mervat-nagar-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. MOHAMED ABDULMOETY",
+                  "title": "Dean",
+                  "affiliation": "National Cancer Institute (NCI), Cairo University",
+                  "image": "/assets/speakers/mohamed-abdulmoety-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                },
+                {
+                  "name": "PROF. DR. RAFAT ABDULFATAH",
+                  "title": "Professor of Medical Oncology, Hematology and Bone Marrow Transplantation",
+                  "affiliation": "National Cancer Institute (NCI), Cairo University",
+                  "image": "/assets/speakers/rafat-abdulfatah-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 9",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, position and portrait are aligned on the same source row."
+                  }
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "GEN. DR. HANAN EL-SHAHAT",
+                  "title": "Head of Police Oncology Center",
+                  "image": "/assets/speakers/hanan-elshahat-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, pages 9-10",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and moderator portrait recur consistently on both session pages."
+                  }
+                },
+                {
+                  "name": "COL. DR. HAZEM IBRAHIM",
+                  "title": "Head of Oncology Department",
+                  "affiliation": "Nasr City Police Hospital",
+                  "image": "/assets/speakers/hazem-ibrahim-page-09.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, pages 9-10",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and moderator portrait recur consistently on both session pages."
+                  }
+                },
+                {
+                  "name": "PROF. DR. NIRVANA MAGDY",
+                  "image": "/assets/speakers/prof-dr-nirvana-magdy-page-10.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 10",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name and portrait are aligned on the same official page layout."
+                  },
+                  "affiliation": "Consultant of Clinical Oncology, Faculty of Medicine, Helwan University; Presidential Initiatives for Women's Health: Towards an Integrated"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. WAHID YOUSRY",
+                  "title": "Professor of Surgical Oncology and Laparoscopic Surgery",
+                  "affiliation": "National Cancer Institute (NCI), Cairo University",
+                  "talk": "Role of Cytoreductive Surgery & HIPEC in Management of Gynecologic Malignancies",
+                  "time": "05:00-05:15",
+                  "image": "/assets/speakers/wahid-yousry-page-10.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 10",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture, time and portrait are aligned on the source page."
+                  }
+                },
+                {
+                  "name": "PROF. DR. NASR AL LAHLOBY",
+                  "title": "Emeritus Professor of Medical Oncology & Hemato-Oncology",
+                  "affiliation": "NCI - Cairo University",
+                  "talk": "Breast Cancer: Magnitude of the Problem in Egypt & How the Presidential Initiative Could Help",
+                  "time": "05:15-05:30",
+                  "image": "/assets/speakers/nasr-al-lahloby-page-10.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 10",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture, time and portrait are aligned on the source page."
+                  }
+                },
+                {
+                  "name": "PROF. DR. NIRVANA MAGDY",
+                  "title": "Consultant of Clinical Oncology",
+                  "affiliation": "Helwan University",
+                  "talk": "Presidential Initiatives for Women's Health: Towards an Integrated National Framework for Prevention & Early Detection",
+                  "time": "05:30-05:45",
+                  "image": "/assets/speakers/nirvana-magdy-page-10.webp",
+                  "imageVerification": {
+                    "source": "Official agenda, page 10",
+                    "status": "verified-from-page-layout",
+                    "identityMatch": "Name, lecture, time and portrait are aligned on the source page."
+                  }
+                }
+              ]
+            },
+            {
+              "time": "06:00-06:15",
+              "title": {
+                "en": "HPG Symposium",
+                "ar": "ندوة HPG"
+              },
+              "type": "symposium",
+              "pages": [
+                11
+              ]
+            },
+            {
+              "time": "06:15-06:30",
+              "title": {
+                "en": "EVA Symposium",
+                "ar": "ندوة EVA"
+              },
+              "type": "symposium",
+              "pages": [
+                11
+              ]
+            },
+            {
+              "time": "06:30-06:45",
+              "title": {
+                "en": "Astellas Symposium",
+                "ar": "ندوة Astellas"
+              },
+              "type": "symposium",
+              "pages": [
+                11
+              ]
+            },
+            {
+              "time": "06:45-08:00",
+              "title": {
+                "en": "Ovarian & Cervical Cancer: Breaking the Silence - Prevention, Early Recognition & Advances in Gynecological Cancer Care",
+                "ar": "سرطان المبيض وعنق الرحم: كسر الصمت - الوقاية والكشف المبكر والتطورات في رعاية أورام النساء"
+              },
+              "type": "session",
+              "pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hall-b",
+          "name": {
+            "en": "Hall B",
+            "ar": "القاعة B"
+          },
+          "sessions": [
+            {
+              "time": "01:30-03:30",
+              "title": {
+                "en": "Radiology",
+                "ar": "الأشعة"
+              },
+              "type": "session",
+              "pages": [
+                14,
+                15,
+                16
+              ]
+            },
+            {
+              "time": "03:30-05:00",
+              "title": {
+                "en": "Egyptian Health Council (EHC)",
+                "ar": "المجلس الصحي المصري"
+              },
+              "type": "session",
+              "pages": [
+                17
+              ]
+            },
+            {
+              "time": "05:00-05:15",
+              "title": {
+                "en": "Alpha Lab & Scan Symposium",
+                "ar": "ندوة Alpha Lab & Scan"
+              },
+              "type": "symposium",
+              "pages": [
+                18
+              ]
+            },
+            {
+              "time": "05:00-07:40",
+              "title": {
+                "en": "Meet the Expert",
+                "ar": "لقاء مع الخبير"
+              },
+              "type": "session",
+              "pages": [
+                18,
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hall-c",
+          "name": {
+            "en": "Hall C",
+            "ar": "القاعة C"
+          },
+          "sessions": [
+            {
+              "time": "01:30-02:30 (talks); 01:30-03:00 (track banner)",
+              "title": {
+                "en": "Diabetology",
+                "ar": "أمراض السكري"
+              },
+              "type": "session",
+              "pages": [
+                20
+              ]
+            },
+            {
+              "time": "02:30-02:45",
+              "title": {
+                "en": "Roche Symposium",
+                "ar": "ندوة Roche"
+              },
+              "type": "symposium",
+              "pages": [
+                20
+              ]
+            },
+            {
+              "time": "02:45-03:00",
+              "title": {
+                "en": "Servier Symposium",
+                "ar": "ندوة Servier"
+              },
+              "type": "symposium",
+              "pages": [
+                20
+              ]
+            },
+            {
+              "time": "03:00-04:30",
+              "title": {
+                "en": "Pulmonary Health in Women: From Fertility to Pregnancy and Beyond",
+                "ar": "صحة الجهاز التنفسي لدى المرأة: من الخصوبة إلى الحمل وما بعده"
+              },
+              "type": "session",
+              "pages": [
+                21,
+                22
+              ]
+            },
+            {
+              "time": "04:30-06:00",
+              "title": {
+                "en": "Fetomaternal Medicine Session",
+                "ar": "جلسة طب الأم والجنين"
+              },
+              "type": "session",
+              "pages": [
+                23
+              ]
+            },
+            {
+              "time": "06:30-08:00",
+              "title": {
+                "en": "Ultrasonography",
+                "ar": "التصوير بالموجات فوق الصوتية"
+              },
+              "type": "session",
+              "pages": [
+                24,
+                25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "memphis",
+          "name": {
+            "en": "Memphis",
+            "ar": "ممفيس"
+          },
+          "sessions": [
+            {
+              "time": "09:00-11:00",
+              "title": {
+                "en": "Nursing Workshop",
+                "ar": "ورشة التمريض"
+              },
+              "type": "workshop",
+              "pages": [
+                26
+              ]
+            },
+            {
+              "time": "01:30-02:30",
+              "title": {
+                "en": "She Speaks, She Swallows, She Thrives: Wellness in Women - Phoniatric Health Across the Lifespan",
+                "ar": "تتحدث وتبلع وتنمو بصحة: صحة المرأة الصوتية عبر مراحل الحياة"
+              },
+              "type": "panel",
+              "pages": [
+                27
+              ]
+            },
+            {
+              "time": "02:30-04:00",
+              "title": {
+                "en": "Pregnancy Counseling in Chronic Liver and GI Diseases",
+                "ar": "إرشادات الحمل مع أمراض الكبد والجهاز الهضمي المزمنة"
+              },
+              "type": "session",
+              "pages": [
+                28
+              ]
+            },
+            {
+              "time": "03:30-03:45",
+              "title": {
+                "en": "Nerhadou Symposium",
+                "ar": "ندوة Nerhadou"
+              },
+              "type": "symposium",
+              "pages": [
+                28
+              ]
+            },
+            {
+              "time": "03:45-04:00",
+              "title": {
+                "en": "Janssen Symposium",
+                "ar": "ندوة Janssen"
+              },
+              "type": "symposium",
+              "pages": [
+                28
+              ]
+            },
+            {
+              "time": "04:00-04:20",
+              "title": {
+                "en": "Opening and Objectives",
+                "ar": "الافتتاح والأهداف"
+              },
+              "type": "opening",
+              "pages": [
+                29
+              ]
+            },
+            {
+              "time": "04:20-04:40",
+              "title": {
+                "en": "Beyond the Prescription: Precision Pharmacy for Women's Health",
+                "ar": "ما وراء الوصفة الطبية: الصيدلة الدقيقة لصحة المرأة"
+              },
+              "type": "session",
+              "pages": [
+                29
+              ]
+            },
+            {
+              "time": "04:40-05:00",
+              "title": {
+                "en": "Drug Response and Medication Safety in Women Across Different Life Stages",
+                "ar": "استجابة الأدوية وسلامتها لدى المرأة في مراحل الحياة المختلفة"
+              },
+              "type": "session",
+              "pages": [
+                29
+              ]
+            },
+            {
+              "time": "05:00-05:15",
+              "title": {
+                "en": "EVA Symposium",
+                "ar": "ندوة EVA"
+              },
+              "type": "symposium",
+              "pages": [
+                29
+              ]
+            },
+            {
+              "time": "05:15-05:30",
+              "title": {
+                "en": "Sponsor Symposium",
+                "ar": "ندوة جهة راعية"
+              },
+              "type": "symposium",
+              "pages": [
+                29
+              ]
+            },
+            {
+              "time": "05:30-08:00",
+              "title": {
+                "en": "Advancing Women's Health Through Clinical Pharmacy: Evidence-Based Care Across Every Life Stage",
+                "ar": "تطوير صحة المرأة من خلال الصيدلة الإكلينيكية: رعاية مبنية على الدليل في جميع مراحل الحياة"
+              },
+              "type": "session",
+              "pages": [
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "id": "day-end",
+          "name": {
+            "en": "Day-end",
+            "ar": "ختام اليوم"
+          },
+          "sessions": [
+            {
+              "time": "08:00",
+              "title": {
+                "en": "Dinner",
+                "ar": "العشاء"
+              },
+              "type": "break",
+              "pages": [
+                19,
+                30
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "date": "2026-12-06",
+      "weekday": {
+        "en": "Sunday",
+        "ar": "الأحد"
+      },
+      "title": {
+        "en": "Day 2",
+        "ar": "اليوم الثاني"
+      },
+      "tracks": [
+        {
+          "id": "hall-a",
+          "name": {
+            "en": "Hall A",
+            "ar": "القاعة A"
+          },
+          "sessions": [
+            {
+              "time": "09:00-10:30",
+              "title": {
+                "en": "Clinical Nutrition: Evidence, Myths and Practical Care Across the Female Life Course",
+                "ar": "التغذية الإكلينيكية: الأدلة والمفاهيم المغلوطة والرعاية العملية عبر مراحل حياة المرأة"
+              },
+              "type": "session",
+              "pages": [
+                31,
+                32
+              ],
+              "chairpersons": [
+                {
+                  "name": "DR. DOAA ABDEL MONEM OTHMAN",
+                  "affiliation": "Internal Medicine & Clinical Nutrition Consultant; Sports Nutrition Specialist"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. OLFAT ABDEL HALIM",
+                  "affiliation": "Internist, Gastroenterologist & Clinical Nutrition Consultant; Police Authority Hospitals | ESPEN Teacher | ENHCA Scientific Board"
+                },
+                {
+                  "name": "DR. HODA ABDEL MONEM",
+                  "affiliation": "Clinical Nutrition consultant, Police authority hospital; Consultant ,ONI European ESPEN Diploma"
+                },
+                {
+                  "name": "DR. SHIMAA FATH ELBAB",
+                  "affiliation": "Head of Clinical Nutrition – Police & Armed Forces Medical Centers -; Clinical Nutrition Consultant | Egyptian Board Scientific Coordinator"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "DR. MARWA MOHAMMED ABD EL AZIZ",
+                  "affiliation": "Deputy Director of the Total Quality Management; Clinical Nutrition Consultant"
+                },
+                {
+                  "name": "LT. COL. DR. ANGIE MAGDY",
+                  "affiliation": "PROF. DR. JIHAN FOUAD; Consultant in Clinical Nutrition"
+                },
+                {
+                  "name": "PROF. DR. JIHAN FOUAD",
+                  "affiliation": "PROF. DR. AMR ABDELMONEIM; Former Head of National Nutrition Institute/Cairo"
+                },
+                {
+                  "name": "DR. OLFAT ABDEL HALIM"
+                }
+              ]
+            },
+            {
+              "time": "10:30-10:45",
+              "title": {
+                "en": "Abbott IbnSina Symposium",
+                "ar": "ندوة Abbott IbnSina"
+              },
+              "type": "symposium",
+              "pages": [
+                33
+              ]
+            },
+            {
+              "time": "10:45-11:00",
+              "title": {
+                "en": "Nestle Symposium",
+                "ar": "ندوة Nestle"
+              },
+              "type": "symposium",
+              "pages": [
+                33
+              ]
+            },
+            {
+              "time": "11:00-12:30",
+              "title": {
+                "en": "Health Insurance Organization",
+                "ar": "الهيئة العامة للتأمين الصحي"
+              },
+              "type": "session",
+              "pages": [
+                34
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR.TAMER MADKOUR",
+                  "affiliation": "PROF. DR. MONIR ZAKI; Chairman of the Board of Directors, Health Insurance"
+                },
+                {
+                  "name": "PROF. DR. MONIR ZAKI",
+                  "affiliation": "PROF. DR. MONA ATYA; Senior Consultant of Medical Oncology"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. NAGLAA MOHAMED SHAHEEN",
+                  "affiliation": "PROF. DR. JOHN GEORGY LABIB; Consultant of Pediatric Hematology, General Authority for"
+                },
+                {
+                  "name": "PROF. DR. SHADY MOHAMED MANSY",
+                  "affiliation": "Consultant of Cardiology & Cardiac Catheterization,; POLICE HOSPITAL,"
+                }
+              ]
+            },
+            {
+              "time": "12:30-12:45",
+              "title": {
+                "en": "AstraZeneca Symposium",
+                "ar": "ندوة AstraZeneca"
+              },
+              "type": "symposium",
+              "pages": [
+                35
+              ]
+            },
+            {
+              "time": "12:45-01:00",
+              "title": {
+                "en": "Janssen Symposium",
+                "ar": "ندوة Janssen"
+              },
+              "type": "symposium",
+              "pages": [
+                35
+              ]
+            },
+            {
+              "time": "01:00-03:00",
+              "title": {
+                "en": "Beyond the Prescription: Empowering Safe Medication Use for Women",
+                "ar": "ما وراء الوصفة الطبية: تعزيز الاستخدام الآمن للأدوية للمرأة"
+              },
+              "type": "session",
+              "pages": [
+                36
+              ],
+              "chairpersons": [
+                {
+                  "name": "BRIG. DR. AHMED ABDELHAMEED",
+                  "affiliation": "PROF. DR. AYMAN NOR ELDIN; Clinical Pharmacist / Pharmacy Consultant"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "MAJ. DR. NOURHAN HASSAN",
+                  "affiliation": "Medical complex police hospital"
+                },
+                {
+                  "name": "MAJ . DR. REHAM ELHADAD",
+                  "affiliation": "Medical complex police hospital; Medical complex police hospital"
+                },
+                {
+                  "name": "MAJ.. DR.NANCY ESSAM",
+                  "affiliation": "Medical complex police hospital; HEAD OF"
+                }
+              ]
+            },
+            {
+              "time": "03:00-04:00",
+              "title": {
+                "en": "Beyond the Prescription: Empowering Safe Medication Use for Women",
+                "ar": "ما وراء الوصفة الطبية: تعزيز الاستخدام الآمن للأدوية للمرأة"
+              },
+              "type": "session",
+              "pages": [
+                37
+              ],
+              "speakers": [
+                {
+                  "name": "MAJ. DR. HADEER TAREK",
+                  "affiliation": "Woman Centered Approach; Woman Centered Approach"
+                },
+                {
+                  "name": "MAJ. DR. SHAHINAZ KIDWANY",
+                  "affiliation": "Medical complex police hospital"
+                },
+                {
+                  "name": "MAJ. DR. RADWA SAID",
+                  "affiliation": "Centered Approach; Centered Approach"
+                }
+              ]
+            },
+            {
+              "time": "04:00-04:15",
+              "title": {
+                "en": "Marcyrl Symposium",
+                "ar": "ندوة Marcyrl"
+              },
+              "type": "symposium",
+              "pages": [
+                38
+              ]
+            },
+            {
+              "time": "04:15-04:30",
+              "title": {
+                "en": "HPG Symposium",
+                "ar": "ندوة HPG"
+              },
+              "type": "symposium",
+              "pages": [
+                38
+              ]
+            },
+            {
+              "time": "04:30-06:30",
+              "title": {
+                "en": "Safe Motherhood",
+                "ar": "الأمومة الآمنة"
+              },
+              "type": "session",
+              "pages": [
+                39,
+                40
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. AHMED MOHAMED AHMED MAKHLOUF",
+                  "affiliation": "PROF. DR. ALI ABDULHAFEEZ; Professor of Obstetrics & Gynecology, Cairo University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. BASMA SAAD EL DEEN",
+                  "affiliation": "Consultant of Ophthalmology & Eye Surgery; PROF. DR. TAREK SHAARAWY"
+                },
+                {
+                  "name": "DR. ABDULLAH MUSA",
+                  "affiliation": "Consultant ObGyn, MD – Cairo University; HEAD OF"
+                },
+                {
+                  "name": "PROF. DR. TAREK SHAARAWY",
+                  "affiliation": "PROF. DR. TAMER ASSAR; University of Geneva,"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. SHERENE ALGINGIHY",
+                  "affiliation": "PROF. DR. HOSSAM MOAFY; Former Head of the Critical Care Medicine Department at"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hall-b",
+          "name": {
+            "en": "Hall B",
+            "ar": "القاعة B"
+          },
+          "sessions": [
+            {
+              "time": "09:00-10:30",
+              "title": {
+                "en": "Infertility",
+                "ar": "العقم"
+              },
+              "type": "session",
+              "pages": [
+                41,
+                42
+              ],
+              "moderators": [
+                {
+                  "name": "Professor and Consultant of Obstetrics, Gynecology",
+                  "affiliation": "Medical director of New Cairo police medical complex"
+                },
+                {
+                  "name": "GEN. DR. HAZEM SHAABAN",
+                  "affiliation": "Medical director of New Cairo police medical complex; PROF. DR. YAHIA WAFA"
+                },
+                {
+                  "name": "Professor and Head of the Department of Obstetrics, Gynecology",
+                  "affiliation": "PROF. DR. SARAH HISHAM; Human Genetics, National Research Centre (NRC)"
+                },
+                {
+                  "name": "PROF. DR. SARAH HISHAM",
+                  "affiliation": "Human Genetics, National Research Centre (NRC)"
+                }
+              ]
+            },
+            {
+              "time": "10:30-11:20",
+              "title": {
+                "en": "IVF Challenges: Case Scenario",
+                "ar": "تحديات الإخصاب المساعد: سيناريو حالة"
+              },
+              "type": "panel",
+              "pages": [
+                43
+              ]
+            },
+            {
+              "time": "11:20-12:45",
+              "title": {
+                "en": "Adenomyosis and Endometriosis: Suppression vs Proceed",
+                "ar": "العضال الغدي والانتباذ البطاني الرحمي: الكبح أم المضي قدمًا"
+              },
+              "type": "debate",
+              "pages": [
+                44
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. ASHRAF ABU ALI",
+                  "affiliation": "PROF. DR. HOSSAM FAHEM; Professor and Head of the Department of Obstetrics, Gynecology"
+                },
+                {
+                  "name": "Professor and Head of the Department of Obstetrics, Gynecology",
+                  "affiliation": "and Infertility, Faculty of Medicine, Al-Azhar University; PROF. DR. ABDEL MAGID SARHAN"
+                },
+                {
+                  "name": "Professor and Consultant of Obstetrics, Gynecology",
+                  "affiliation": "PROF. DR.TAISEER MAAROUF; Professor of Obstetrics, Gynecology and IVF, Faculty of"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. ABUBAKR ALNASHAR",
+                  "affiliation": "PROF. DR.AHMED YOUSEF RIZK; Professor & Head of Obstetrics and Gynecology"
+                }
+              ]
+            },
+            {
+              "time": "12:45-01:00",
+              "title": {
+                "en": "Astellas Symposium",
+                "ar": "ندوة Astellas"
+              },
+              "type": "symposium",
+              "pages": [
+                45
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. AML AHMED FARAG",
+                  "affiliation": "Clinical Nutrition Consultant; Lecturer at Kasr Al Ainy Faculty of Medicine, Cairo University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "GEN. DR. SAYED ELSHERBENY",
+                  "affiliation": "PROF. DR. SOBHY ABOU LOUZ; Professor of Obstetrics & Gynecology, Ain Shams"
+                },
+                {
+                  "name": "PROF. DR. MAHA ZAMZAM",
+                  "affiliation": "PROF. DR. MOHAMED ELGEBELY; Professor of Orthopedics, Ain Shams University"
+                }
+              ]
+            },
+            {
+              "time": "01:00-02:30",
+              "title": {
+                "en": "Women's Health",
+                "ar": "صحة المرأة"
+              },
+              "type": "session",
+              "pages": [
+                45,
+                46
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. AML AHMED FARAG",
+                  "affiliation": "Clinical Nutrition Consultant; Lecturer at Kasr Al Ainy Faculty of Medicine, Cairo University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "GEN. DR. SAYED ELSHERBENY",
+                  "affiliation": "PROF. DR. SOBHY ABOU LOUZ; Professor of Obstetrics & Gynecology, Ain Shams"
+                },
+                {
+                  "name": "PROF. DR. MAHA ZAMZAM",
+                  "affiliation": "PROF. DR. MOHAMED ELGEBELY; Professor of Orthopedics, Ain Shams University"
+                }
+              ]
+            },
+            {
+              "time": "02:30-03:00",
+              "title": {
+                "en": "Coffee Break",
+                "ar": "استراحة قهوة"
+              },
+              "type": "break",
+              "pages": [
+                46
+              ]
+            },
+            {
+              "time": "03:00-05:30",
+              "title": {
+                "en": "Gynecologic Oncology",
+                "ar": "أورام النساء"
+              },
+              "type": "session",
+              "pages": [
+                47,
+                48
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF.DR. ABDALLAH MOUSA",
+                  "affiliation": "PROF. DR. ADEL FATHY; Professor of Oncology"
+                },
+                {
+                  "name": "LT. COL. DR. AHMED DOBALL",
+                  "affiliation": "PROF. DR. EHAB HASSANIN; Professor of Obstetrics & Gynecology and Gynecologic Oncology"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. MOHAMED RAMADAN",
+                  "affiliation": "PROF. DR. WAHID YOUSRY; Professor of Surgical Oncology and Laparoscopic Surgery, National"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. MOHAMED HAMDY",
+                  "affiliation": "PROF. DR. KHALID ATALLAH; Lecturer of Surgical Oncology, Oncology Center,"
+                },
+                {
+                  "name": "PROF. DR. KHALID ATALLAH",
+                  "affiliation": "Lecturer of Surgical Oncology, Oncology Center,; Mansoura University (OCMU)"
+                },
+                {
+                  "name": "PROF. DR. HESHAM ABUTALEB",
+                  "affiliation": "PROF. DR. ALSAED ABDULHADY; Prof. of ObGyn, Mansoura University – President, Egyptian"
+                }
+              ]
+            },
+            {
+              "time": "05:30-08:00",
+              "title": {
+                "en": "Minimally Invasive Surgery",
+                "ar": "الجراحة طفيفة التوغل"
+              },
+              "type": "session",
+              "pages": [
+                49,
+                50
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. AHMED YOSSEF RIZK",
+                  "affiliation": "PROF. DR. ATEYA MOHAMED; Consultant in Gynecological Laparoscopic Surgery, Al-Azhar"
+                },
+                {
+                  "name": "PROF. DR. ATEYA MOHAMED",
+                  "affiliation": "Consultant in Gynecological Laparoscopic Surgery, Al-Azhar; University"
+                },
+                {
+                  "name": "PROF.DR. AHMED IBRAHIM HASSANIN",
+                  "affiliation": "PROF. DR. AHMED YOSSEF RIZK; Consultant in Gynecological Laparoscopic Surgery, Benha University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. MOHAMMED AMER",
+                  "affiliation": "Consultant in Gynecological Laparoscopic Surgery, Ain Shams; University"
+                },
+                {
+                  "name": "PROF.DR. OMAR ABDELAZIZ",
+                  "affiliation": "PROF. DR. SAMIR ABDALLAH; Consultant in Gynecological Laparoscopic Surgery, Al-Azhar"
+                },
+                {
+                  "name": "PROF. DR. SAMIR ABDALLAH",
+                  "affiliation": "Consultant in Gynecological Laparoscopic Surgery, Al-Azhar; University"
+                },
+                {
+                  "name": "Professor and former Head of the Obstetrics & Gynecology",
+                  "affiliation": "PROF. DR. AHMED SABER; Department at Ain Shams University"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF.DR. MAHMOUD ZAKHERA",
+                  "affiliation": "PROF. DR. MOHAMMED AMER; Consultant in Gynecological Laparoscopic Surgery, Ain Shams"
+                },
+                {
+                  "name": "PROF. DR. WALEED SHAALAN",
+                  "affiliation": "PROF. DR. AYMAN ASSAF; Senior Consultant in Gynecologic Oncology"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hall-c",
+          "name": {
+            "en": "Hall C",
+            "ar": "القاعة C"
+          },
+          "sessions": [
+            {
+              "time": "09:00-10:30",
+              "title": {
+                "en": "Aesthetic Dermatology in Women's Health",
+                "ar": "الأمراض الجلدية التجميلية وصحة المرأة"
+              },
+              "type": "session",
+              "pages": [
+                51,
+                52
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. ABDELRAHMAN EL NASHAR",
+                  "affiliation": "Cairo University; PROF. DR. AHMED NOUH"
+                },
+                {
+                  "name": "CAPT. DR.AHMED FAWZY MOHAMED AHMED",
+                  "affiliation": "PROF. DR. DOAA MAHGOUB; Professor of Dermatology, Kasr Al Ainy, Cairo University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. ABDELRAHMAN EL NASHAR",
+                  "affiliation": "PROF. DR. DOAA MAHGOUB; Cairo University"
+                },
+                {
+                  "name": "LT.COL. DR. MOSTAFA RAOUF MOSTAFA",
+                  "affiliation": "Consultant Dermatologist & Venereologist - Egyptian Armed Forces; Medical Services"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. RASHA EL BARBARY",
+                  "affiliation": "PROF. DR. MAGED EL SHEIKH; Consultant Dermatologist"
+                },
+                {
+                  "name": "PROF. DR. MAGED EL SHEIKH",
+                  "affiliation": "PROF. DR. FATMA BADR; Consultant Dermatologist"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED KHATER",
+                  "affiliation": "PROF. RASHA EL BARBARY; Consultant Dermatologist"
+                }
+              ]
+            },
+            {
+              "time": "10:30-10:45",
+              "title": {
+                "en": "Janssen Symposium",
+                "ar": "ندوة Janssen"
+              },
+              "type": "symposium",
+              "pages": [
+                52
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. RASHA EL BARBARY",
+                  "affiliation": "PROF. DR. MAGED EL SHEIKH; Consultant Dermatologist"
+                },
+                {
+                  "name": "PROF. DR. MAGED EL SHEIKH",
+                  "affiliation": "PROF. DR. FATMA BADR; Consultant Dermatologist"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED KHATER",
+                  "affiliation": "PROF. RASHA EL BARBARY; Consultant Dermatologist"
+                }
+              ]
+            },
+            {
+              "time": "10:45-11:00",
+              "title": {
+                "en": "Novartis Symposium",
+                "ar": "ندوة Novartis"
+              },
+              "type": "symposium",
+              "pages": [
+                52
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. RASHA EL BARBARY",
+                  "affiliation": "PROF. DR. MAGED EL SHEIKH; Consultant Dermatologist"
+                },
+                {
+                  "name": "PROF. DR. MAGED EL SHEIKH",
+                  "affiliation": "PROF. DR. FATMA BADR; Consultant Dermatologist"
+                },
+                {
+                  "name": "PROF. DR. MOHAMED KHATER",
+                  "affiliation": "PROF. RASHA EL BARBARY; Consultant Dermatologist"
+                }
+              ]
+            },
+            {
+              "time": "11:00-12:30",
+              "title": {
+                "en": "Plastic Surgery",
+                "ar": "جراحة التجميل"
+              },
+              "type": "session",
+              "pages": [
+                53,
+                54
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. MAHER HASAN",
+                  "affiliation": "PROF. DR. MOHAMED MAGDY EL-NAGGAR; Head of Breast Surgery, Baheya Hospitals & Professor"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. YASSER HELMY",
+                  "affiliation": "PROFESSOR OF; UNIVERSITY"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. MOHAMED MAGDY EL-NAGGAR",
+                  "affiliation": "PROF. DR. OMAR SHERIF OMAR; Professor of Surgical Oncology & Oncoplastic Breast"
+                }
+              ]
+            },
+            {
+              "time": "12:30-01:10",
+              "title": {
+                "en": "Advancing Maternal & Neonatal Nursing: From Evidence to Excellence",
+                "ar": "تطوير تمريض الأمومة وحديثي الولادة: من الدليل إلى التميز"
+              },
+              "type": "panel",
+              "pages": [
+                55
+              ],
+              "chairpersons": [
+                {
+                  "name": "PROF. DR. KAWTHAR MAHMOUD",
+                  "affiliation": "President of the; PROF. DR. AMINA ELNAMR"
+                },
+                {
+                  "name": "PROF. DR. AMINA ELNAMR",
+                  "affiliation": "Dean of the Faculty of Nursing, Delta University; PROF. DR. ENAS MOHAMED"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. HANAN FAHMY",
+                  "affiliation": "DIRECTOR OF; Dean of the Faculty of Nursing, Badr University"
+                },
+                {
+                  "name": "PROF. DR. FATMA ABED",
+                  "affiliation": "PROF. DR. HANAN FAHMY; Dean of the Faculty of Nursing, Badr University"
+                },
+                {
+                  "name": "PROF. DR. HAYAM TANTAWI",
+                  "affiliation": "DIRECTOR OF; MEDICAL SERVICES"
+                },
+                {
+                  "name": "PROF. DR. ENAS MOHAMED",
+                  "affiliation": "PROF. DR. FATMA ABED; Dean of the Faculty of Nursing, Cairo University"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. SAHAR MOUSA",
+                  "affiliation": "Dean of the Faculty of Nursing, ElNahda University; CONSULTANT"
+                },
+                {
+                  "name": "PROF. DR. WAGEDA ANWAR",
+                  "affiliation": "CONSULTANT; MEDICAL SERVICES"
+                }
+              ]
+            },
+            {
+              "time": "01:10-01:50",
+              "title": {
+                "en": "Women's Reproductive Health Nursing: Prevention, Education & Empowerment",
+                "ar": "تمريض الصحة الإنجابية للمرأة: الوقاية والتثقيف والتمكين"
+              },
+              "type": "panel",
+              "pages": [
+                56
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. NAHED FEKRY",
+                  "affiliation": "Prof of Obstetric and Gynecological Nursing, Ain Shams University; Director of the Quality Center at May University"
+                },
+                {
+                  "name": "PROF. DR. SAMAH FAISAL",
+                  "affiliation": "Dean of the Faculty of Nursing, May 15 University"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. AMANY SHEBL",
+                  "affiliation": "DDean of the Faculty of Nursing, Horus University; Nursing Consultant - Egyptian Armed Forces Medical Services"
+                },
+                {
+                  "name": "PROF. DR. ABEER ZAKRAYA",
+                  "affiliation": "PROF. DR. AMANY SHEBL; DDean of the Faculty of Nursing, Horus University"
+                },
+                {
+                  "name": "MAJ. DR.ASMAA SAAD MOHAMED SAAD",
+                  "affiliation": "Nursing Consultant - Egyptian Armed Forces Medical Services; PROF.DR.ASMAA NASR"
+                }
+              ]
+            },
+            {
+              "time": "01:50-03:00",
+              "title": {
+                "en": "Artificial Intelligence in Women's Health Nursing: Transforming Care, Innovation & Patient Safety",
+                "ar": "الذكاء الاصطناعي في تمريض صحة المرأة: تطوير الرعاية والابتكار وسلامة المرضى"
+              },
+              "type": "panel",
+              "pages": [
+                57
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. WAFAA ABDELAZIM",
+                  "affiliation": "DDean of the Faculty of Nursing, MUST University; PROF. DR. WAFFA OUDA"
+                },
+                {
+                  "name": "PROF. DR. WAFFA OUDA",
+                  "affiliation": "Professor of Pediatric Nursing; Committee, Supreme Council of Universities."
+                },
+                {
+                  "name": "CAPT. DR. HADEER SAMY EL-SAYED ALI MOHAMED",
+                  "affiliation": "Nursing Consultant - Egyptian Armed Forces Medical Services"
+                },
+                {
+                  "name": "CAPT. DR.RANIA RAGAB FAHMY MOHAMED",
+                  "affiliation": "Nursing Consultant - Egyptian Armed Forces Medical Services"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. HANAN ELZABLAWY",
+                  "affiliation": "PROF. DR. NAGLA AHMED; Dean of the Faculty of Nursing, Al Ryada University"
+                },
+                {
+                  "name": "PROF. DR. NAGLA AHMED",
+                  "affiliation": "Dean of the Faculty of Nursing, Al Ryada University; PROF. DR. SAHER YASSIN"
+                }
+              ]
+            },
+            {
+              "time": "02:30-03:00",
+              "title": {
+                "en": "Coffee Break",
+                "ar": "استراحة قهوة"
+              },
+              "type": "break",
+              "pages": [
+                57
+              ]
+            },
+            {
+              "time": "03:00-05:00",
+              "title": {
+                "en": "Pediatrics",
+                "ar": "طب الأطفال"
+              },
+              "type": "session",
+              "pages": [
+                58,
+                59
+              ],
+              "chairpersons": [
+                {
+                  "name": "BRIG. DR. MOSTAFA DARWISH",
+                  "affiliation": "Assistant director Nasr city police hospital; Head of pediatrics, Neonatal and pediatric ICU departments, New"
+                },
+                {
+                  "name": "LT. COL. DR ABD ALHAFEZ HASSAN",
+                  "affiliation": "Consultant of Pediatrics & Neonatology; Head of pediatrics and NICU departments"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. NESRINE RADWAN",
+                  "affiliation": "PROF. DR. SHAYMA MUSTAFA; Associate Professor of Pediatrics, Pediatric Allergy,"
+                },
+                {
+                  "name": "PROF. DR. RADWA ABD EL SALAM",
+                  "affiliation": "Lecturer of Pediatric Gastroenterology, Ain Shams; University"
+                },
+                {
+                  "name": "PROF. DR. MENNAT ALLAH ZAKARIA",
+                  "affiliation": "Neuropsychiatry Unit, Faculty of Medicine, Ain Shams University; PROF. DR, SAHAR SHAKER"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "COL. DR. NADA ABU SAEDA",
+                  "affiliation": "PROF. DR. RANIA ABDO; Professor of Pediatrics & Neonatology"
+                },
+                {
+                  "name": "PROF. DR. DALIA ABDELBASEER",
+                  "affiliation": "PROF. DR. NAGLAA NABIL; Consultant of pediatric endocrinology agouza police hospital"
+                },
+                {
+                  "name": "PROF. DR. NAGLAA NABIL",
+                  "affiliation": "Prof. of Pediatrics; Consultant of Pediatrics"
+                },
+                {
+                  "name": "professor and Head of Pediatric Cardiology Department .",
+                  "affiliation": "head of pediatric; police hospital"
+                }
+              ]
+            },
+            {
+              "time": "05:00-06:30",
+              "title": {
+                "en": "Orthopedic Surgery",
+                "ar": "جراحة العظام"
+              },
+              "type": "session",
+              "pages": [
+                60
+              ],
+              "moderators": [
+                {
+                  "name": "MAJ. GEN. HOSSAM OSMAN",
+                  "affiliation": "DIRECTOR GENERAL OF POLICE HOSPITALS, CAIRO AND"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "memphis",
+          "name": {
+            "en": "Memphis",
+            "ar": "ممفيس"
+          },
+          "sessions": [
+            {
+              "time": "09:00-10:30",
+              "title": {
+                "en": "Medical AI Basic Practice and Research Masterclass Workshop",
+                "ar": "ورشة متقدمة في أساسيات تطبيقات وأبحاث الذكاء الاصطناعي الطبي"
+              },
+              "type": "workshop",
+              "pages": [
+                61
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR.RAOUF ROSHDY",
+                  "affiliation": "Consultant of Obstetrics and Gynecology"
+                }
+              ]
+            },
+            {
+              "time": "10:30-10:45",
+              "title": {
+                "en": "Sponsor Symposium",
+                "ar": "ندوة جهة راعية"
+              },
+              "type": "symposium",
+              "pages": [
+                62
+              ]
+            },
+            {
+              "time": "10:45-11:00",
+              "title": {
+                "en": "Boehringer Ingelheim Symposium",
+                "ar": "ندوة Boehringer Ingelheim"
+              },
+              "type": "symposium",
+              "pages": [
+                62
+              ]
+            },
+            {
+              "time": "11:00-01:30",
+              "title": {
+                "en": "Psychiatry",
+                "ar": "الطب النفسي"
+              },
+              "type": "session",
+              "pages": [
+                63
+              ],
+              "chairpersons": [
+                {
+                  "name": "GEN. DR. IBRAHIM BADAWY",
+                  "affiliation": "PROF. DR. MOMTAZ ABDELWAHAB; Prof, President of the Egyptian Psychiatric Association"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "CAPT. DR.AHMED IBRAHIM",
+                  "affiliation": "Psychiatry, Medical; Consultant Psychiatrist- Egyptian Armed Forces"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "Professor and Head of Psychiatry, Kasr Al Ainy, Cairo",
+                  "affiliation": "PROF. DR. HESHAM RAMY; Professor of Psychiatry, Okasha Institute"
+                },
+                {
+                  "name": "COL. DR. AHMED EL-SAEED EL-SAYED",
+                  "affiliation": "Association; Consultant Psychiatrist - Egyptian Armed Forces"
+                }
+              ]
+            },
+            {
+              "time": "01:30-03:00",
+              "title": {
+                "en": "Hysteroscopy Masterclass",
+                "ar": "درس متقدم في منظار الرحم"
+              },
+              "type": "masterclass",
+              "pages": [
+                64
+              ],
+              "speakers": [
+                {
+                  "name": "PROF.DR. AYMAN ASSAF"
+                }
+              ]
+            },
+            {
+              "time": "02:30-03:00",
+              "title": {
+                "en": "Coffee Break",
+                "ar": "استراحة قهوة"
+              },
+              "type": "break",
+              "pages": [
+                64
+              ]
+            },
+            {
+              "time": "03:00-04:00",
+              "title": {
+                "en": "Breast Intervention Masterclass: Hands-on Ultrasound-Guided Techniques",
+                "ar": "درس متقدم للتدخلات بالثدي: تقنيات عملية موجهة بالموجات فوق الصوتية"
+              },
+              "type": "masterclass",
+              "pages": [
+                65
+              ],
+              "moderators": [
+                {
+                  "name": "PROF DR. RANIA AHMED SHAFIK",
+                  "affiliation": "Radiology Consultant at Nasr City Police Hospital; Radiology Consultant at New Cairo"
+                },
+                {
+                  "name": "PROF DR. MARWA ABDELHAKIM",
+                  "affiliation": "Radiology Consultant at New Cairo; Police Medical complex"
+                },
+                {
+                  "name": "PROF. DR. NASHWA ABDEL KADER",
+                  "affiliation": "CONSULTANT. DEPUTY; HEAD OF RADIOLOGY"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "GEN. DR. AHMED IBRAHIM NASSAR",
+                  "affiliation": "Head of IR unit, Agouza Police Hospital; Professor of Gastroenterology and Hepatology"
+                },
+                {
+                  "name": "PROF DR. OMNIA YOUSRY",
+                  "affiliation": "Radiology Consultant at New Cairo; Police Medical complex"
+                }
+              ]
+            },
+            {
+              "time": "04:00-06:30",
+              "title": {
+                "en": "Fetal Medicine Masterclass: Materno-Fetal Excellence",
+                "ar": "درس متقدم في طب الجنين: التميز في رعاية الأم والجنين"
+              },
+              "type": "masterclass",
+              "pages": [
+                66
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. MAYA M. ABDELRAZEK",
+                  "affiliation": "MD, MRCOG Asst. Prof. of OB/GYN, Ain Shams"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. HEND GALAL ELDEEN",
+                  "affiliation": "Assoc. Prof. of Diagnostic; PROF. DR. HEBA MAMDOUH SADEK"
+                },
+                {
+                  "name": "PROF. DR. HEBA MAMDOUH SADEK",
+                  "affiliation": "Uterine Anomalies, Ain Shams University; PROF. DR. MAI ELGAMAL"
+                }
+              ]
+            },
+            {
+              "time": "06:30-08:00",
+              "title": {
+                "en": "Bronchoscopy Masterclass and Workshop",
+                "ar": "درس متقدم وورشة عمل في تنظير القصبات"
+              },
+              "type": "workshop",
+              "pages": [
+                67
+              ],
+              "speakers": [
+                {
+                  "name": "PROF.DR.MOHAMED HANTERA",
+                  "affiliation": "Dean of faculty of Medicine Tanta university"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thebes",
+          "name": {
+            "en": "Thebes",
+            "ar": "طيبة"
+          },
+          "sessions": [
+            {
+              "time": "09:00-10:30",
+              "title": {
+                "en": "Essential of Laparoscopy Masterclass",
+                "ar": "درس متقدم في أساسيات جراحة المناظير"
+              },
+              "type": "masterclass",
+              "pages": [
+                68
+              ]
+            },
+            {
+              "time": "10:30-11:00",
+              "title": {
+                "en": "Artificial Intelligence Session",
+                "ar": "جلسة الذكاء الاصطناعي"
+              },
+              "type": "session",
+              "pages": [
+                69
+              ],
+              "speakers": [
+                {
+                  "name": "DR . MOHAB ANWAR ESMAIL",
+                  "affiliation": "University"
+                },
+                {
+                  "name": "PROF. DR. HATEM ZAGHLOUL"
+                }
+              ]
+            },
+            {
+              "time": "11:00-11:30",
+              "title": {
+                "en": "Physiotherapy: Beyond Swelling - Lymphedema, Lipedema and the Power of Collaboration",
+                "ar": "العلاج الطبيعي: ما وراء التورم - الوذمة اللمفية والوذمة الشحمية وقوة التعاون"
+              },
+              "type": "panel",
+              "pages": [
+                70
+              ],
+              "moderators": [
+                {
+                  "name": "PROF. DR. LOBNA KHALED EL-MASRY",
+                  "affiliation": "Physical Therapist & Lymphatic Drainage Specialist; PROF. DR. WAHID YOUSRY"
+                }
+              ],
+              "panelists": [
+                {
+                  "name": "PROF. DR. AHMED ALY HASSAN",
+                  "affiliation": "Head of the Plastic Surgery Departments; Ain Shams University"
+                },
+                {
+                  "name": "PROF. DR. AHMED MAMDOUH ABDELKADER",
+                  "affiliation": "Associate Prof & Associate Dean, School of Health and Social Work,; Physiotherapy Program, University of Hertfordshire hosted by"
+                }
+              ]
+            },
+            {
+              "time": "11:30-12:00",
+              "title": {
+                "en": "Women's Pelvic Floor Disorders: A Multidisciplinary Approach",
+                "ar": "اضطرابات قاع الحوض لدى المرأة: نهج متعدد التخصصات"
+              },
+              "type": "panel",
+              "pages": [
+                71
+              ],
+              "moderators": [
+                {
+                  "name": "GEN. DR. AHMED GHALWASH",
+                  "affiliation": "ASSISTANT DIRECTOR; Consultant of Hepatology and Gastroenterology"
+                },
+                {
+                  "name": "COLONEL. DR. DINA SAEED",
+                  "affiliation": "ASSISTANT DIRECTOR; Consultant of Obstetrics and Gynecology; Head of the Obstetrics"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "COL. DR. MOSTAFA HUSSAIN",
+                  "affiliation": "ASSISTANT DIRECTOR; Consultant of Obstetrics and Gynecology; Head of the Obstetrics"
+                }
+              ],
+              "panelists": [
+                {
+                  "name": "PROF. DR. AHMED FATHY SAMHAN",
+                  "affiliation": "Dean of the Faculty of Physical Therapy, Suez National; University; Consultant of Physical Therapy for Surgery"
+                },
+                {
+                  "name": "MAJ. GEN. DR. NABIL FEKRY",
+                  "image": "/assets/speakers/nabil-fekry-president.webp",
+                  "imageVerification": {
+                    "source": "User-provided official portrait",
+                    "status": "verified-by-user",
+                    "identityMatch": "The user identified this portrait as MAJ. GEN. DR. NABIL FEKRY."
+                  },
+                  "affiliation": "Director of the General; Administration of Hospital Affairs"
+                }
+              ]
+            },
+            {
+              "time": "12:00-12:30",
+              "title": {
+                "en": "Save the Curve, Shape the Future: Early Detection, Timely Intervention, Better Future",
+                "ar": "حافظوا على انحناء العمود الفقري لتشكيل المستقبل: كشف مبكر وتدخل في الوقت المناسب ومستقبل أفضل"
+              },
+              "type": "panel",
+              "pages": [
+                72
+              ],
+              "moderators": [
+                {
+                  "name": "COLONEL DR. SOUAD MOHAMED",
+                  "affiliation": "Head of the Pediatric Physical Therapy Department,; Nasr City Police Hospital."
+                },
+                {
+                  "name": "LT. COL. DR. MAHER KHALIL IBRAHIM",
+                  "affiliation": "Head of the Pediatric Physical Therapy Department,; PhD, Cairo University Lecturer of Physical Therapy Physical"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. AL QASSEM AMIN",
+                  "affiliation": "Consultant of Spine Surgery at Al Helal Hospital; Vice President; of the Egyptian Endoscopic Spine Surgery Association"
+                }
+              ]
+            },
+            {
+              "time": "12:30-02:30",
+              "title": {
+                "en": "Autoimmune and Allergy Aspects in Women's Health",
+                "ar": "جوانب المناعة الذاتية والحساسية في صحة المرأة"
+              },
+              "type": "session",
+              "pages": [
+                73
+              ]
+            },
+            {
+              "time": "03:00-06:30",
+              "title": {
+                "en": "Colposcopy Masterclass",
+                "ar": "درس متقدم في منظار عنق الرحم"
+              },
+              "type": "masterclass",
+              "pages": [
+                74
+              ],
+              "moderators": [
+                {
+                  "name": "DR. AHMED IBRAHIM",
+                  "affiliation": "Assistant lecturer of obstetrics and gynecology; Lecturer of obstetrics and gynaecology CIN management"
+                },
+                {
+                  "name": "DR. SOAD ABDELFATTAH",
+                  "affiliation": "Assistant lecturer of obs, gyn; Lecturer of obstetric and gynecology"
+                },
+                {
+                  "name": "Colposcopy in Special Situation",
+                  "affiliation": "Lecturer of Obs & Gyn Benha University - IVF consultant"
+                },
+                {
+                  "name": "PROF. DR. AHMED KASEM",
+                  "affiliation": "Assistant professor of obstetrics and gynecology; Lecturer of obst& gync Benha University"
+                },
+                {
+                  "name": "Colposcopy of vulva and vagina",
+                  "affiliation": "Lecturer of obst& gync Benha University; HEAD OF THE FETAL"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "PROF. DR. WAGDY MEGAHED AMER",
+                  "affiliation": "Assistant professor Obs & Gyn Banha university; Assistant lecturer of Obs, gyn"
+                }
+              ]
+            },
+            {
+              "time": "06:30-08:00",
+              "title": {
+                "en": "Clinical Nutrition Masterclass",
+                "ar": "درس متقدم في التغذية الإكلينيكية"
+              },
+              "type": "masterclass",
+              "pages": [
+                75
+              ],
+              "chairpersons": [
+                {
+                  "name": "LT. COL. DR. ANGIE MAGDY",
+                  "affiliation": "PROF. DR. MONA HEGAZY; Professor of Internal Medicine & Hepatology – Cairo University"
+                }
+              ],
+              "moderators": [
+                {
+                  "name": "DR. JIHAN ABDELMONEIM ABDALLAH",
+                  "affiliation": "Clinical Nutrition consultant Internal Medicine consultant; Clinical Nutrition Consultant – New Cairo Police Medical"
+                },
+                {
+                  "name": "DR. SALLY FOUAD ABDELHAMID KHALIL",
+                  "affiliation": "Clinical Nutrition Consultant – New Cairo Police Medical; Clinical Nutrition Specialist at Police Hospital"
+                }
+              ],
+              "speakers": [
+                {
+                  "name": "DR. MARINA IBRAHIM",
+                  "affiliation": "Clinical Nutrition Specialist at Police Hospital; Assoc. Prof. of Pharmacology"
+                },
+                {
+                  "name": "BRIG. GEN.DR. REHAB ABDELMAWGOD",
+                  "affiliation": "PROF. DR. SHERY NABIL; Professor, Cairo University | President of MHAPA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "day-end",
+          "name": {
+            "en": "Day-end",
+            "ar": "ختام اليوم"
+          },
+          "sessions": [
+            {
+              "time": "08:00",
+              "title": {
+                "en": "Dinner",
+                "ar": "العشاء"
+              },
+              "type": "break",
+              "pages": [
+                40,
+                50,
+                67
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

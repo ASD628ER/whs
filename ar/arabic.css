@@ -1,0 +1,276 @@
+html[dir="rtl"] body {
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] .display,
+html[dir="rtl"] .program-track-content h3 {
+  font-family: Tahoma, Arial, sans-serif;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .about-page h1,
+html[dir="rtl"] .about-page h2,
+html[dir="rtl"] .about-page h3 {
+  font-family: Tahoma, Arial, sans-serif;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .brand-conference,
+html[dir="rtl"] .footer-brand,
+html[dir="rtl"] .nav-wrap > .brand,
+html[dir="rtl"] .nav-wrap > .menu-toggle {
+  direction: ltr;
+}
+
+html[dir="rtl"] .brand-conference {
+  flex-direction: row;
+}
+
+html[dir="rtl"] .brand-conference > span:not(.brand-authorities) {
+  text-align: left;
+}
+
+html[dir="rtl"] .nav {
+  direction: rtl;
+  gap: clamp(9px, 1.5vw, 20px);
+}
+
+html[dir="rtl"] .nav a,
+html[dir="rtl"] .language-switch {
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .hero-copy,
+html[dir="rtl"] .page-hero .container,
+html[dir="rtl"] .section-head,
+html[dir="rtl"] .two-col,
+html[dir="rtl"] .welcome-grid,
+html[dir="rtl"] .contact-card,
+html[dir="rtl"] .form,
+html[dir="rtl"] .program-overview-heading,
+html[dir="rtl"] .program-update {
+  text-align: right;
+}
+
+html[dir="rtl"] .hero-actions {
+  justify-content: flex-start;
+}
+
+html[dir="rtl"] .hero-home .hero-copy h1 {
+  font-size: clamp(32px, 6vw, 62px);
+  line-height: 1.2;
+}
+
+html[dir="rtl"] .hero-home .arabic-title-line {
+  display: block;
+  white-space: nowrap;
+}
+
+html[dir="rtl"] .about-summit-section {
+  padding-block: 88px;
+}
+
+html[dir="rtl"] .about-summit-section .two-col {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+html[dir="rtl"] .about-summit-section .section-label {
+  padding-top: 0;
+  font-size: 11px;
+}
+
+html[dir="rtl"] .about-summit-section .display {
+  max-width: 790px;
+  margin-bottom: 20px;
+  font-size: clamp(32px, 3.6vw, 48px);
+  line-height: 1.35;
+}
+
+html[dir="rtl"] .about-summit-section .body-copy {
+  max-width: 760px;
+  margin: 0;
+  font-size: clamp(14px, 1.2vw, 16px);
+  line-height: 1.9;
+}
+
+html[dir="rtl"] .about-summit-section .stats {
+  gap: clamp(14px, 2.2vw, 28px);
+  margin-top: 32px;
+}
+
+html[dir="rtl"] .about-summit-section .stats strong {
+  font-size: 13px;
+}
+
+html[dir="rtl"] .about-summit-section .stats span {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+html[dir="rtl"] .hero h1 .hero-title-shine::after,
+html[dir="rtl"] .page-title-shine-word::after {
+  animation-name: rtlTitleShine;
+}
+
+@keyframes rtlTitleShine {
+  0%,
+  18% {
+    background-position: 0 50%;
+  }
+
+  78%,
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[dir="rtl"] .hero h1 .hero-title-shine::after,
+  html[dir="rtl"] .page-title-shine-word::after {
+    animation: none;
+  }
+}
+
+html[dir="rtl"] .countdown-divider {
+  flex: 0 0 1px;
+}
+
+html[dir="rtl"] .section-head > p {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+html[dir="rtl"] .stats > div {
+  border-right: 0;
+  border-left: 1px solid var(--line);
+}
+
+html[dir="rtl"] .stats > div:last-child {
+  border-left: 0;
+}
+
+html[dir="rtl"] .journey-card {
+  border-right: 0;
+  border-left: 1px solid var(--line);
+}
+
+html[dir="rtl"] .journey-card:last-child {
+  border-left: 0;
+}
+
+html[dir="rtl"] .program-track {
+  text-align: right;
+}
+
+html[dir="rtl"] .program-track-content p[dir="ltr"] {
+  direction: ltr;
+  text-align: left;
+}
+
+html[dir="rtl"] .contact-map-header {
+  text-align: right;
+}
+
+html[dir="rtl"] .footer-links {
+  direction: rtl;
+}
+
+html[dir="rtl"] .language-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--pink);
+  white-space: nowrap;
+}
+
+@media (max-width: 1050px) {
+  html[dir="rtl"] .nav {
+    gap: 9px;
+  }
+
+  html[dir="rtl"] .nav a {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 760px) {
+  html[dir="rtl"] .about-summit-section {
+    padding-block: 64px;
+  }
+
+  html[dir="rtl"] .about-summit-section .two-col {
+    gap: 14px;
+  }
+
+  html[dir="rtl"] .about-summit-section .section-label {
+    padding-top: 0;
+  }
+
+  html[dir="rtl"] .about-summit-section .display {
+    max-width: 620px;
+    margin-bottom: 16px;
+    font-size: clamp(28px, 7vw, 38px);
+    line-height: 1.4;
+  }
+
+  html[dir="rtl"] .about-summit-section .body-copy {
+    font-size: 14px;
+  }
+
+  html[dir="rtl"] .about-summit-section .stats {
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  html[dir="rtl"] .about-summit-section .stats span {
+    font-size: 12px;
+  }
+
+  html[dir="rtl"] .nav {
+    direction: rtl;
+  }
+
+  html[dir="rtl"] .nav a {
+    text-align: right;
+    font-size: 13px;
+  }
+
+  html[dir="rtl"] .hero-copy,
+  html[dir="rtl"] .page-hero .container,
+  html[dir="rtl"] .section-head,
+  html[dir="rtl"] .two-col,
+  html[dir="rtl"] .welcome-grid {
+    text-align: center;
+  }
+
+  html[dir="rtl"] .hero-actions {
+    justify-content: center;
+  }
+
+  html[dir="rtl"] .cta-actions {
+    justify-content: center;
+  }
+
+  html[dir="rtl"] .journey-card {
+    border-left: 0;
+  }
+
+  html[dir="rtl"] .stats > div {
+    border-left: 0;
+  }
+
+  html[dir="rtl"] .contact-map-header {
+    align-items: stretch;
+  }
+}

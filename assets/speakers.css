@@ -1,0 +1,260 @@
+.speakers-content {
+  padding-top: 46px;
+  padding-bottom: 88px;
+}
+
+.speakers-toolbar {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.speakers-toolbar h2 {
+  margin: 5px 0 0;
+  color: var(--plum);
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.15;
+}
+
+.speakers-controls {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+}
+
+.speakers-search {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.speakers-search input {
+  width: min(280px, 34vw);
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.speakers-search input:focus {
+  border-color: var(--pink);
+  outline: 3px solid rgba(216, 47, 114, .12);
+}
+
+.speakers-day-filters {
+  display: flex;
+  gap: 6px;
+}
+
+.speakers-day-filters button {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.speakers-day-filters button.active {
+  border-color: var(--plum);
+  background: var(--plum);
+  color: #fff;
+}
+
+.speakers-summary {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.speaker-card {
+  position: relative;
+  min-height: 196px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 26px rgba(53, 23, 37, .04);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.speaker-card::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--pink);
+  content: "";
+}
+
+.speaker-card:hover {
+  border-color: rgba(101, 29, 66, .24);
+  box-shadow: 0 14px 34px rgba(53, 23, 37, .08);
+  transform: translateY(-2px);
+}
+
+.speaker-copy {
+  min-width: 0;
+  padding: 17px 18px 15px 20px;
+}
+
+.speaker-copy h3 {
+  margin: 0 0 7px;
+  color: var(--plum);
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.speaker-title,
+.speaker-affiliation,
+.speaker-role {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.speaker-title {
+  color: var(--ink);
+  font-weight: 750;
+}
+
+.speaker-role {
+  display: inline-flex;
+  margin-top: 8px;
+  padding: 3px 8px;
+  border: 1px solid rgba(216, 47, 114, .14);
+  border-radius: 999px;
+  background: #fff8fb;
+  color: var(--pink);
+  font-size: 9.5px;
+  font-weight: 750;
+  letter-spacing: .02em;
+}
+
+.speaker-sessions {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.speaker-session-link {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+.speaker-session-link strong {
+  color: var(--deep);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.speaker-session-link:hover strong,
+.speaker-session-link:focus-visible strong {
+  color: var(--pink);
+}
+
+.speaker-session-day,
+.speaker-session-time {
+  color: var(--muted);
+  font-size: 9.5px;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.speakers-empty {
+  grid-column: 1 / -1;
+  padding: 28px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  text-align: center;
+}
+
+html[dir="rtl"] .speaker-card {
+  direction: rtl;
+}
+
+@media (max-width: 980px) {
+  .speakers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .speakers-content {
+    padding-top: 32px;
+    padding-bottom: 64px;
+  }
+
+  .speakers-toolbar {
+    display: block;
+  }
+
+  .speakers-controls {
+    display: grid;
+    margin-top: 16px;
+  }
+
+  .speakers-search input {
+    width: 100%;
+  }
+
+  .speakers-day-filters {
+    width: 100%;
+  }
+
+  .speakers-day-filters button {
+    flex: 1;
+  }
+
+  .speakers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .speaker-card {
+    min-height: 0;
+  }
+
+  .speaker-card::before {
+    width: 2px;
+  }
+
+  .speaker-copy {
+    padding: 15px 16px 14px 18px;
+  }
+
+  .speaker-copy h3 {
+    font-size: 15px;
+  }
+}
