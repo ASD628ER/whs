@@ -2417,9 +2417,9 @@ footer {
 
 .organizer-page-logo {
   display: block;
-  width: min(100%, 366px);
+  width: min(100%, 220px);
   height: auto;
-  max-height: 268px;
+  max-height: 162px;
   margin-inline: auto;
   object-fit: contain;
 }
